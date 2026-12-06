@@ -1,0 +1,121 @@
+/* Code Review Results — approved CodeLedger palette only */
+
+#reviewResult.review-result-dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(900px, calc(100vw - 32px));
+    max-width: 900px;
+    max-height: min(82vh, 760px);
+    padding: 26px;
+    overflow: auto;
+    background: #010001;
+    color: #FFFFFF;
+    border: 1px solid #285F6B;
+    border-radius: 16px;
+    box-shadow: 0 20px 70px rgba(1, 0, 1, .75);
+}
+
+#reviewResult.review-result-dialog::backdrop {
+    background: rgba(1, 0, 1, .82);
+}
+
+.review-result-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 16px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #285F6B;
+}
+
+#reviewResultTitle {
+    margin: 0;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.review-result-close {
+    flex-shrink: 0;
+    padding: 8px 16px;
+    color: #FFFFFF;
+    background: #285F6B;
+    border: 1px solid #367D8A;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.review-result-close:hover,
+.review-result-close:focus-visible {
+    background: #367D8A;
+    outline: 2px solid #FFFFFF;
+    outline-offset: 2px;
+}
+
+#reviewResultContent,
+#reviewResultContent p,
+#reviewResultContent li,
+#reviewResultContent span {
+    color: #FFFFFF;
+}
+
+#reviewResultContent h5,
+#reviewResultContent strong,
+#reviewResultContent b {
+    color: #367D8A;
+}
+
+#reviewResultContent .alert {
+    color: #FFFFFF;
+    background: #133336;
+    border: 1px solid #367D8A;
+}
+
+#reviewResultContent .table-responsive {
+    overflow-x: auto;
+}
+
+#reviewResultContent table {
+    width: 100%;
+    margin-top: 16px;
+    color: #FFFFFF;
+    background: #010001;
+    border-color: #285F6B;
+}
+
+#reviewResultContent th {
+    color: #FFFFFF;
+    background: #285F6B;
+    border-color: #367D8A;
+}
+
+#reviewResultContent td {
+    color: #FFFFFF;
+    background: #133336;
+    border-color: #285F6B;
+}
+
+#reviewResultContent tr:nth-child(even) td {
+    background: #010001;
+}
+
+@media (max-width: 600px) {
+    #reviewResult.review-result-dialog {
+        width: calc(100vw - 20px);
+        max-height: 88vh;
+        padding: 18px;
+    }
+
+    .review-result-header {
+        align-items: flex-start;
+    }
+}
+
+
+/* Final heading override: enforce the approved white theme. */
+#reviewResult.review-result-dialog .review-result-header #reviewResultTitle,
+#reviewResult.review-result-dialog .review-result-header h4 {
+    color: #FFFFFF !important;
+    background: transparent !important;
+}

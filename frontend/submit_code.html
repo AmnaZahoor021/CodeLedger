@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Submit Code | CodeLedger</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/submit_code.css">
+    <link rel="stylesheet" href="assets/css/codeledger-theme.css">
+    <link rel="stylesheet" href="assets/css/review-results.css?v=2">
+    <link rel="icon" type="image/png" href="assets/images/codeledger-favicon.png">
+</head>
+
+<body class="dashboard-body submit-code-page">
+
+    <!-- Sidebar -->
+    <aside class="dashboard-sidebar">
+        <div class="sidebar-logo">
+            <span class="brand-mark">&lt;/&gt;</span>
+            <h4>CodeLedger</h4>
+        </div>
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav class="sidebar-nav" aria-label="Main navigation">
+            <a href="dashboard.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg></span><span class="nav-label">Dashboard</span></a><a href="submit_code.html" class="sidebar-link active"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><span class="nav-label">Submit Code</span></a><a href="review_history.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2M4 4v5h5"/></svg></span><span class="nav-label">Review History</span></a><a href="bug_reports.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 8h8a3 3 0 0 1 3 3v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5v-5a3 3 0 0 1 3-3ZM9 8l-2-3m8 3 2-3M8 12H3m18 0h-5M8 17H3m18 0h-5M12 3v5"/></svg></span><span class="nav-label">Bug Reports</span></a><a href="analytics.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 19V5m0 14h17M8 15l4-4 3 2 5-7"/></svg></span><span class="nav-label">Analytics</span></a>
+            <a href="technical_debt.html" class="sidebar-link">
+                <span class="nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                        <path d="M4 19V5m0 14h16M7 15l4-4 3 2 4-6"/>
+                        <circle cx="18" cy="5" r="2"/>
+                    </svg>
+                </span>
+                <span class="nav-label">Technical Debt</span>
+            </a>
+
+        </nav>
+        <div class="sidebar-label">PREFERENCES</div>
+        <nav class="sidebar-nav" aria-label="Preferences">
+            <a href="my_projects.html" class="sidebar-link">
+<span class="nav-icon" aria-hidden="true">
+<svg class="my-projects-folder-icon" width="20" height="20" viewBox="0 0 24 24"
+fill="none" stroke="currentColor" stroke-width="1.8"
+stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 6.75A1.75 1.75 0 0 1 4.75 5h5.1l2 2h7.4A1.75 1.75 0 0 1 21 8.75v9.5A1.75 1.75 0 0 1 19.25 20H4.75A1.75 1.75 0 0 1 3 18.25z"/>
+<path d="M3 9h18"/>
+</svg>
+</span>
+<span class="nav-label">My Projects</span>
+</a>
+<a href="settings.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.5 2.6-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.9h-3l-.3-1.9a8 8 0 0 1-1.7-1l-1.7.7-1.5-2.6 1.4-1.1a8 8 0 0 1 0-2l-1.4-1.1 1.5-2.6 1.7.7a8 8 0 0 1 1.7-1L12.7 6h3l.3 1.9a8 8 0 0 1 1.7 1l1.7-.7 1.5 2.6-1.4 1.1a8 8 0 0 1-.1 2.1Z"/></svg></span><span class="nav-label">Settings</span></a>
+        </nav>
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <strong>CodeLedger</strong>
+                <small>Code review and software quality management.</small>
+            </div>
+        </div>
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-topbar">
+            <div>
+                <h2>Submit Code</h2>
+                <p>Submit source code for a rule-based quality and security review.</p>
+            </div>
+        </header>
+
+
+        <!-- Information Banner -->
+        <section class="submit-banner">
+            <div>
+                <h3>Let's Improve Your Code</h3>
+                <p>
+                    Upload your source code or paste it directly into the editor
+                    to run a static code-quality and security review.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Submission Form -->
+        <section class="submit-card">
+
+            <form id="codeReviewForm">
+
+                <!-- Project Information -->
+                <div class="form-section">
+
+                    <h4>Project Information</h4>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label for="projectName" class="form-label">
+                                Project Name
+                            </label>
+
+                            <select class="form-select" id="projectId" required>
+                                <option value="">Loading your projects...</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="language" class="form-label">
+                                Programming Language
+                            </label>
+
+                            <select class="form-select" id="language" required>
+
+                                <option value="">Select Language</option>
+                                <option value="python">Python</option>
+                                <option value="java">Java</option>
+                                                                <option value="html">HTML</option>
+
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="mt-3">
+                        <label for="newProjectName" class="form-label">
+                            Or create a new project
+                        </label>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input
+                                    type="text"
+                                    id="newProjectName"
+                                    class="form-control"
+                                    maxlength="255"
+                                    placeholder="New project name"
+                                >
+                            </div>
+
+                            <div class="col-md-6">
+                                <input
+                                    type="text"
+                                    id="newProjectDescription"
+                                    class="form-control"
+                                    maxlength="1000"
+                                    placeholder="Project description (optional)"
+                                >
+                            </div>
+
+                            <div class="col-12 d-flex justify-content-end">
+                                <button
+                                    type="button"
+                                    id="createProjectButton"
+                                    class="btn btn-outline-secondary"
+                                >
+                                    Create
+                                </button>
+                            </div>
+                        </div>
+
+                        <div id="projectStatus" class="mt-2" aria-live="polite"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- Code Editor -->
+                <div class="form-section">
+
+                    <div class="editor-heading">
+                        <div>
+                            <h4>Source Code</h4>
+                            <p>Paste your code below.</p>
+                        </div>
+
+                        <span class="editor-language" id="editorLanguage">
+                            No language selected
+                        </span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="manualFileName" class="form-label">
+                            File Name
+                        </label>
+                        <input
+                            type="text"
+                            id="manualFileName"
+                            class="form-control"
+                            placeholder="e.g. authentication.py"
+                            maxlength="255"
+                            autocomplete="off"
+                        >
+                        <small>Choose a meaningful name for your source code.</small>
+                    </div>
+
+                    <div class="code-editor">
+
+                        <div class="editor-toolbar">
+                            <span class="editor-dot red"></span>
+                            <span class="editor-dot yellow"></span>
+                            <span class="editor-dot green"></span>
+
+                            <span class="editor-title">code-editor</span>
+                        </div>
+
+                        <textarea
+                            id="sourceCode"
+                            placeholder="// Paste your source code here..."
+                            spellcheck="false"
+                            required
+                        ></textarea>
+
+                        <div class="editor-footer">
+                            <span id="lineCount">Lines: 1</span>
+                            <span id="charCount">Characters: 0</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- File Upload -->
+               <!-- File Upload -->
+<div class="form-section">
+
+    <h4>Upload Your Code Files</h4>
+
+    <div class="upload-area" id="uploadArea">
+
+        <div class="upload-icon">↑</div>
+
+        <h5>Drag and drop your files here</h5>
+
+        <p>or click below to browse multiple files</p>
+
+        <input
+            type="file"
+            id="codeFile"
+            accept=".py,.java,.html"
+            multiple
+            hidden
+        >
+
+        <button type="button" id="browseButton" class="browse-btn">
+            Browse Files
+        </button>
+
+        <small id="fileName">
+            Supported formats: PY, JAVA, HTML
+        </small>
+
+    </div>
+
+    <div id="selectedFiles" class="selected-files"></div>
+
+</div>
+
+                <!-- Review Information -->
+                <div class="form-section">
+                    <h4>Review Configuration</h4>
+                    <p>
+                        CodeLedger automatically checks your submission using
+                        its available static-analysis rules for the selected language.
+                    </p>
+                </div>
+
+
+                <!-- Buttons -->
+                <div class="submit-actions">
+
+                    <button type="button" id="clearCode" class="clear-btn">
+                        Clear Code
+                    </button>
+
+                    <button type="submit" class="review-btn">
+                        Review My Code
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <dialog id="reviewResult" class="review-result-dialog"
+                aria-labelledby="reviewResultTitle">
+            <div class="review-result-header">
+                <h4 id="reviewResultTitle">Code Review Results</h4>
+                <button type="button" id="closeReviewResult"
+                        class="review-result-close" aria-label="Close review results">
+                    Close
+                </button>
+            </div>
+            <div id="reviewResultContent" aria-live="polite"></div>
+        </dialog>
+
+
+        <footer class="dashboard-footer">
+            © 2026 CodeLedger. All rights reserved.
+        </footer>
+
+    </main>
+
+
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/submit_code.js"></script>
+
+    <script src="assets/js/sidebar.js"></script>
+</body>
+</html>
