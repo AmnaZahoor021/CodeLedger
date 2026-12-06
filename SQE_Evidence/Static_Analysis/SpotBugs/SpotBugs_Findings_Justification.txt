@@ -1,0 +1,56 @@
+SPOTBUGS STATIC ANALYSIS - FINDINGS JUSTIFICATION
+
+Project: CodeLedger
+Tool: SpotBugs 4.9.8.2
+
+INITIAL FINDINGS: 9
+FINAL FINDINGS: 8
+RESOLVED FINDINGS: 1
+
+1. EI_EXPOSE_REP2 - SecurityConfig
+The warning concerns constructor injection of JwtAuthenticationFilter.
+This is standard Spring dependency injection. Defensive copying is
+not appropriate for a Spring-managed filter.
+
+2. THROWS_METHOD_THROWS_CLAUSE_BASIC_EXCEPTION - SecurityConfig
+The securityFilterChain method declares throws Exception.
+This is commonly required by the Spring Security HttpSecurity
+configuration API.
+
+3. EI_EXPOSE_REP2 - ProjectController
+The warning concerns constructor injection of ProjectService.
+The service is a Spring-managed dependency, so defensive copying
+would be inappropriate.
+
+4. EI_EXPOSE_REP - CodeSubmission
+The getProject() method returns a JPA relationship.
+The relationship is required by Hibernate entity mapping.
+
+5. EI_EXPOSE_REP2 - CodeSubmission
+The constructor stores a Project entity relationship.
+This is required to associate a code submission with its project.
+
+6. EI_EXPOSE_REP - Project
+The getUser() method returns a JPA relationship.
+The relationship is required to associate a project with its owner.
+
+7. EI_EXPOSE_REP2 - Project
+The constructor stores a User entity relationship.
+This supports the project's ownership mapping.
+
+8. EI_EXPOSE_REP2 - Project
+The setUser() method assigns the User entity relationship.
+This supports JPA relationship management.
+
+CONCLUSION
+
+One SpotBugs finding was resolved by making JwtService final.
+The remaining eight findings were reviewed individually.
+
+They concern framework dependency injection, Spring Security
+configuration, and JPA entity relationships. They were retained
+because applying defensive copying or removing these relationships
+could interfere with framework functionality.
+
+These findings are documented and should not be interpreted as
+proof that the application has zero security or quality issues.

@@ -1,0 +1,51 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24571 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO]
+[INFO] ---------------------< com.codeledger:codeledger >----------------------
+[INFO] Building codeledger 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- checkstyle:3.6.0:checkstyle (default-cli) @ codeledger ---
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-releases (https://maven.java.net/content/repositories/releases/): (certificate_expired) PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+[WARNING] Unable to find a URL to the parent project. The parent menu will NOT be added.
+[INFO] Rendering content with org.apache.maven.skins:maven-fluido-skin:jar:2.0.0-M9 skin
+[INFO] Starting audit...
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/controller/CodeSubmissionController.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/controller/CodeSubmissionController.java:14:47: Using the '.*' form of import should be avoided - org.springframework.web.bind.annotation.*. [AvoidStarImport]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/controller/HealthController.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/controller/ProjectController.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/controller/ProjectController.java:14:47: Using the '.*' form of import should be avoided - org.springframework.web.bind.annotation.*. [AvoidStarImport]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/controller/AuthController.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/controller/AuthController.java:10:47: Using the '.*' form of import should be avoided - org.springframework.web.bind.annotation.*. [AvoidStarImport]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/entity/User.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/entity/User.java:3:27: Using the '.*' form of import should be avoided - jakarta.persistence.*. [AvoidStarImport]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/entity/CodeSubmission.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/entity/CodeSubmission.java:3:27: Using the '.*' form of import should be avoided - jakarta.persistence.*. [AvoidStarImport]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/entity/Project.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/entity/Project.java:3:27: Using the '.*' form of import should be avoided - jakarta.persistence.*. [AvoidStarImport]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/repository/ProjectRepository.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/repository/CodeSubmissionRepository.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/repository/UserRepository.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/service/CodeSubmissionService.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/service/AuthService.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/service/ProjectService.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/service/JwtService.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/CodeledgerApplication.java:9:1: File contains tab characters (this is the first instance). [FileTabCharacter]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/dto/CodeSubmissionResponse.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/dto/AuthResponse.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/dto/CodeSubmissionRequest.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/dto/ProjectRequest.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/dto/LoginRequest.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/dto/ProjectResponse.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/dto/RegisterRequest.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/java/com/codeledger/config/SecurityConfig.java:1: File does not end with a newline. [NewlineAtEndOfFile]
+[ERROR] /home/heiwaaito/Projects/codeledger/src/main/resources/application.properties:1: File does not end with a newline. [NewlineAtEndOfFile]
+Audit done.
+[INFO] There are 30 errors reported by Checkstyle 10.21.1 with config/checkstyle.xml ruleset.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.708 s
+[INFO] Finished at: 2026-11-22T15:22:13+05:00
+[INFO] ------------------------------------------------------------------------
