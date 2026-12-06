@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | CodeLedger</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/codeledger-theme.css">
+    <link rel="stylesheet" href="assets/css/settings.css">
+    <link rel="icon" type="image/png" href="assets/images/codeledger-favicon.png">
+</head>
+
+<body class="dashboard-body">
+
+    <aside class="dashboard-sidebar">
+        <div class="sidebar-logo">
+            <span class="brand-mark">&lt;/&gt;</span>
+            <h4>CodeLedger</h4>
+        </div>
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav class="sidebar-nav" aria-label="Main navigation">
+            <a href="dashboard.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg></span><span class="nav-label">Dashboard</span></a><a href="submit_code.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><span class="nav-label">Submit Code</span></a><a href="review_history.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2M4 4v5h5"/></svg></span><span class="nav-label">Review History</span></a><a href="bug_reports.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 8h8a3 3 0 0 1 3 3v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5v-5a3 3 0 0 1 3-3ZM9 8l-2-3m8 3 2-3M8 12H3m18 0h-5M8 17H3m18 0h-5M12 3v5"/></svg></span><span class="nav-label">Bug Reports</span></a><a href="analytics.html" class="sidebar-link"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 19V5m0 14h17M8 15l4-4 3 2 5-7"/></svg></span><span class="nav-label">Analytics</span></a>
+            <a href="technical_debt.html" class="sidebar-link">
+                <span class="nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                        <path d="M4 19V5m0 14h16M7 15l4-4 3 2 4-6"/>
+                        <circle cx="18" cy="5" r="2"/>
+                    </svg>
+                </span>
+                <span class="nav-label">Technical Debt</span>
+            </a>
+
+        </nav>
+        <div class="sidebar-label">PREFERENCES</div>
+        <nav class="sidebar-nav" aria-label="Preferences">
+            <a href="my_projects.html" class="sidebar-link">
+<span class="nav-icon" aria-hidden="true">
+<svg class="my-projects-folder-icon" width="20" height="20" viewBox="0 0 24 24"
+fill="none" stroke="currentColor" stroke-width="1.8"
+stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 6.75A1.75 1.75 0 0 1 4.75 5h5.1l2 2h7.4A1.75 1.75 0 0 1 21 8.75v9.5A1.75 1.75 0 0 1 19.25 20H4.75A1.75 1.75 0 0 1 3 18.25z"/>
+<path d="M3 9h18"/>
+</svg>
+</span>
+<span class="nav-label">My Projects</span>
+</a>
+<a href="settings.html" class="sidebar-link active"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
+<circle cx="12" cy="12" r="3.2"/>
+<path d="M19.4 13.5a7.7 7.7 0 0 0 0-3l1.2-.9-1.5-2.6-1.4.6a7.7 7.7 0 0 0-2.6-1.5L14.9 4h-3l-.2 2.1a7.7 7.7 0 0 0-2.6 1.5l-1.4-.6-1.5 2.6 1.2.9a7.7 7.7 0 0 0 0 3l-1.2.9 1.5 2.6 1.4-.6a7.7 7.7 0 0 0 2.6 1.5l.2 2.1h3l.2-2.1a7.7 7.7 0 0 0 2.6-1.5l1.4.6 1.5-2.6-1.2-.9Z"/>
+</svg></span><span class="nav-label">Settings</span></a>
+        </nav>
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <strong>CodeLedger</strong>
+                <small>Code review and software quality management.</small>
+            </div>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-topbar">
+            <div>
+                <div class="breadcrumb-text">Preferences / Settings</div>
+                <h2>Settings</h2>
+                <p>View your account information and manage your session.</p>
+            </div>
+
+            <div class="dashboard-user">
+                <div class="user-avatar" id="settingsAvatar">U</div>
+                <div>
+                    <h6>Account</h6>
+                    <small>Developer</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="settings-intro">
+            <div>
+                <span class="welcome-tag">ACCOUNT PREFERENCES</span>
+                <h3>Manage Your Workspace</h3>
+                <p>Review your authenticated account details and session.</p>
+            </div>
+            <div class="settings-intro-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.5 2.6-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.9h-3l-.3-1.9a8 8 0 0 1-1.7-1l-1.7.7-1.5-2.6 1.4-1.1a8 8 0 0 1 0-2l-1.4-1.1 1.5-2.6 1.7.7a8 8 0 0 1 1.7-1L12.7 6h3l.3 1.9a8 8 0 0 1 1.7 1l1.7-.7 1.5 2.6-1.4 1.1a8 8 0 0 1-.1 2.1Z"/></svg></div>
+        </section>
+
+        <div id="settingsMessage" class="settings-message" role="status" aria-live="polite"></div>
+
+        <div class="settings-grid">
+
+            <!-- ACCOUNT INFORMATION -->
+            <section class="dashboard-panel settings-panel settings-panel-wide">
+                <div class="settings-heading">
+                    <div class="settings-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+                    <div>
+                        <h3>Account Information</h3>
+                        <p>Your currently authenticated CodeLedger account.</p>
+                    </div>
+                </div>
+
+                <form id="profileForm" novalidate>
+                    <div class="settings-field">
+                        <label for="settingsFullName">Full Name</label>
+                        <input type="text" id="settingsFullName" name="name"
+                               maxlength="100" autocomplete="name" required>
+                    </div>
+                    <div class="settings-field">
+                        <label for="settingsEmail">Email Address</label>
+                        <input type="email" id="settingsEmail" name="email" readonly>
+                        <small class="settings-help-text">Your account email cannot be changed here.</small>
+                    </div>
+                    <button type="submit" class="settings-primary-btn" id="saveProfile">Save Profile</button>
+                </form>
+            </section>
+
+            <section class="dashboard-panel settings-panel">
+                <div class="settings-heading">
+                    <div class="settings-icon" aria-hidden="true">&#128274;</div>
+                    <div>
+                        <h3>Change Password</h3>
+                        <p>Update your account password securely.</p>
+                    </div>
+                </div>
+                <form id="passwordForm" novalidate>
+                    <div class="settings-field">
+                        <label for="currentPassword">Current Password</label>
+                        <input type="password" id="currentPassword" autocomplete="current-password" required>
+                    </div>
+                    <div class="settings-field">
+                        <label for="newPassword">New Password</label>
+                        <input type="password" id="newPassword" autocomplete="new-password"
+                               minlength="8" maxlength="72" required>
+                    </div>
+                    <div class="settings-field">
+                        <label for="confirmPassword">Confirm New Password</label>
+                        <input type="password" id="confirmPassword" autocomplete="new-password"
+                               minlength="8" maxlength="72" required>
+                    </div>
+                    <small class="settings-help-text">Use 8–72 characters with uppercase and lowercase letters, a number, and a special character.</small>
+                    <button type="submit" class="settings-primary-btn" id="savePassword">Update Password</button>
+                </form>
+            </section>
+
+            <section class="dashboard-panel settings-panel">
+                <div class="settings-heading">
+                    <div class="settings-icon" aria-hidden="true">&#128276;</div>
+                    <div>
+                        <h3>Notification Preferences</h3>
+                        <p>Choose which account notifications you prefer.</p>
+                    </div>
+                </div>
+                <form id="notificationsForm">
+                    <div class="settings-toggle-row">
+                        <div><strong>Email Notifications</strong><small>General account-related email preferences.</small></div>
+                        <label class="settings-switch" for="emailNotifications">
+                            <input type="checkbox" id="emailNotifications"><span aria-hidden="true"></span>
+                        </label>
+                    </div>
+                    <div class="settings-toggle-row">
+                        <div><strong>Review Notifications</strong><small>Notifications related to code reviews.</small></div>
+                        <label class="settings-switch" for="reviewNotifications">
+                            <input type="checkbox" id="reviewNotifications"><span aria-hidden="true"></span>
+                        </label>
+                    </div>
+                    <div class="settings-toggle-row">
+                        <div><strong>Weekly Summary</strong><small>Weekly activity summary preference.</small></div>
+                        <label class="settings-switch" for="weeklySummaryNotifications">
+                            <input type="checkbox" id="weeklySummaryNotifications"><span aria-hidden="true"></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="settings-primary-btn" id="saveNotifications">Save Preferences</button>
+                    <small class="settings-help-text">These settings store preferences; notification delivery must be configured separately.</small>
+                </form>
+            </section>
+
+        </div>
+
+                <!-- ACCOUNT ACTIONS -->
+        <section class="dashboard-panel settings-account-panel">
+
+            <div class="settings-heading">
+                <div class="settings-icon">↪</div>
+                <div>
+                    <h3>Account Actions</h3>
+                    <p>Sign out of your account.</p>
+                </div>
+            </div>
+
+            <a href="#" id="logoutButton" class="settings-logout-btn">
+                ↪ Logout
+            </a>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            © 2026 CodeLedger. All rights reserved.
+            <span>Settings</span>
+        </footer>
+
+    </main>
+
+    <script src="assets/js/api.js"></script>
+
+<script id="codeledger-user-header">
+document.addEventListener("DOMContentLoaded", function () {
+    const API = window.CodeLedgerAPI;
+    const user = API && API.getUser ? API.getUser() : null;
+    const card = document.querySelector(".dashboard-user");
+    const name = user && typeof user.name === "string" ? user.name.trim() : "";
+
+    if (!card) return;
+
+    if (!name) {
+        card.hidden = true;
+        return;
+    }
+
+    const heading = card.querySelector("h6");
+    const avatar = card.querySelector(".user-avatar");
+
+    if (heading) heading.textContent = name;
+    if (avatar) avatar.textContent = name.charAt(0).toUpperCase();
+});
+</script>
+
+    <script src="assets/js/settings.js"></script>
+    <script src="assets/js/sidebar.js"></script>
+</body>
+</html>

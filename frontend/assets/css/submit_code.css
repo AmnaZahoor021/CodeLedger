@@ -1,0 +1,818 @@
+/* Submit Code Page */
+
+.submit-banner {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.submit-banner h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.submit-banner p {
+    margin: 0;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.submit-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.form-section {
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.form-section h4 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-control,
+.form-select {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.editor-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.editor-heading h4 {
+    margin-bottom: 5px;
+}
+
+.editor-heading p {
+    color: #6b7280;
+    margin: 0;
+}
+
+.editor-language {
+    background: #eef2ff;
+    color: #4f46e5;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.code-editor {
+    background: #111827;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.editor-toolbar {
+    background: #1f2937;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.editor-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.red {
+    background: #ef4444;
+}
+
+.yellow {
+    background: #facc15;
+}
+
+.green {
+    background: #22c55e;
+}
+
+.editor-title {
+    color: #9ca3af;
+    margin-left: 12px;
+    font-size: 13px;
+}
+
+.code-editor textarea {
+    width: 100%;
+    min-height: 300px;
+    resize: vertical;
+    background: #111827;
+    color: #e5e7eb;
+    border: none;
+    outline: none;
+    padding: 20px;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.code-editor textarea::placeholder {
+    color: #6b7280;
+}
+
+.editor-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #1f2937;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.upload-area {
+    border: 2px dashed #a5b4fc;
+    background: #f8faff;
+    border-radius: 12px;
+    padding: 35px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    border-color: #6366f1;
+    background: #eef2ff;
+}
+
+.upload-icon {
+    font-size: 35px;
+    color: #6366f1;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.upload-area h5 {
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.upload-area p {
+    color: #6b7280;
+}
+
+.browse-btn {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+.browse-btn:hover {
+    background: #4338ca;
+}
+
+.upload-area small {
+    display: block;
+    color: #6b7280;
+    margin-top: 10px;
+}
+
+.review-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.review-options label {
+    background: #f3f4f6;
+    padding: 12px 16px;
+    border-radius: 8px;
+    color: #374151;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.review-options input {
+    margin-right: 7px;
+    accent-color: #4f46e5;
+}
+
+.submit-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.clear-btn {
+    background: #f3f4f6;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.clear-btn:hover {
+    background: #e5e7eb;
+}
+
+.review-btn {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.review-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.25);
+}
+
+@media (max-width: 768px) {
+
+    .submit-card {
+        padding: 20px;
+    }
+
+    .submit-banner {
+        padding: 22px;
+    }
+
+    .review-options {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .submit-actions {
+        flex-direction: column;
+    }
+
+    .submit-actions button {
+        width: 100%;
+    }
+
+    .editor-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+}
+/* MULTIPLE FILE UPLOAD */
+
+.upload-area {
+    transition: all 0.3s ease;
+}
+
+.upload-area.drag-over {
+    border-color: #8B7CFF;
+    background: rgba(139, 124, 255, 0.10);
+    transform: scale(1.01);
+}
+
+.selected-files {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.selected-file-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    background: #151F32;
+    border: 1px solid #26364D;
+    border-radius: 10px;
+    color: #F1F5F9;
+}
+
+.selected-file-item span {
+    flex: 1;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.file-open-btn,
+.file-remove-btn {
+    padding: 7px 13px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.file-open-btn {
+    background: rgba(139, 124, 255, 0.15);
+    color: #A99FFF;
+    border: 1px solid #6558C9;
+}
+
+.file-open-btn:hover {
+    background: #6558C9;
+    color: white;
+}
+
+.file-remove-btn {
+    background: rgba(240, 82, 82, 0.12);
+    color: #F87171;
+    border: 1px solid #803B45;
+}
+
+.file-remove-btn:hover {
+    background: #D94343;
+    color: white;
+}
+
+@media (max-width: 576px) {
+    .selected-file-item {
+        flex-wrap: wrap;
+    }
+
+    .selected-file-item span {
+        flex-basis: 100%;
+    }
+}
+
+/* =========================================
+   CODELEDGER THEME — SUBMIT CODE PAGE
+========================================= */
+
+body {
+    background: #F8F5EF !important;
+    color: #3D3025 !important;
+}
+
+:root {
+    --primary: #5B4632;
+    --secondary: #C8792C;
+    --background: #F8F5EF;
+    --card: #FFFFFF;
+    --text-muted: #76695D;
+}
+
+.submit-banner {
+    background: linear-gradient(135deg, #5B4632, #805B3C);
+    color: #FFFFFF;
+}
+
+.submit-banner p,
+.submit-banner h3 {
+    color: #FFFFFF;
+}
+
+.submit-card {
+    background: #FFFFFF;
+    color: #3D3025;
+    border: 1px solid #E9DFD0;
+}
+
+.submit-card h4,
+.form-section h4,
+.form-label,
+.editor-heading h4 {
+    color: #5B4632 !important;
+}
+
+.submit-card p,
+.submit-card small,
+.editor-heading p {
+    color: #76695D;
+}
+
+.form-control,
+.form-select {
+    background-color: #FFFFFF;
+    color: #3D3025;
+    border-color: #D8C8B5;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #C8792C;
+    box-shadow: 0 0 0 3px rgba(200, 121, 44, 0.15);
+}
+
+.editor-language {
+    background: #F4D9A0;
+    color: #5B4632;
+}
+
+.upload-area {
+    background: #FBF7EF;
+    border-color: #C8792C;
+}
+
+.upload-area:hover,
+.upload-area.drag-over {
+    background: #F4D9A0;
+    border-color: #A85F20;
+}
+
+.upload-icon {
+    color: #C8792C;
+}
+
+.upload-area h5 {
+    color: #5B4632;
+}
+
+.upload-area p,
+.upload-area small {
+    color: #76695D;
+}
+
+.browse-btn,
+.review-btn {
+    background: #C8792C;
+    color: #FFFFFF;
+}
+
+.browse-btn:hover,
+.review-btn:hover {
+    background: #A85F20;
+    color: #FFFFFF;
+}
+
+.clear-btn {
+    background: #F4D9A0;
+    color: #5B4632;
+    border-color: #D8B979;
+}
+
+.clear-btn:hover {
+    background: #EBD095;
+    color: #493725;
+}
+
+.selected-file-item {
+    background: #FBF7EF;
+    border: 1px solid #E5D6C3;
+    color: #3D3025;
+}
+
+.selected-file-item span {
+    color: #3D3025;
+}
+
+.file-open-btn {
+    background: #F4D9A0;
+    color: #5B4632;
+    border-color: #D8B979;
+}
+
+.file-open-btn:hover {
+    background: #C8792C;
+    color: #FFFFFF;
+}
+
+.file-remove-btn {
+    background: #FFF1ED;
+    color: #A83224;
+    border-color: #E8B8AE;
+}
+
+.file-remove-btn:hover {
+    background: #B93828;
+    color: #FFFFFF;
+}
+
+/* Review result readability */
+
+#reviewResult {
+    background: #FFFFFF;
+    color: #3D3025;
+}
+
+#reviewResult h4 {
+    color: #5B4632 !important;
+}
+
+#reviewResultContent {
+    color: #3D3025 !important;
+}
+
+#reviewResultContent p,
+#reviewResultContent span,
+#reviewResultContent div,
+#reviewResultContent li {
+    color: #3D3025;
+}
+
+#reviewResultContent strong,
+#reviewResultContent b {
+    color: #5B4632;
+}
+
+#reviewResultContent table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #3D3025;
+    background: #FFFFFF;
+}
+
+#reviewResultContent th {
+    background: #F4D9A0;
+    color: #5B4632;
+    text-align: left;
+}
+
+#reviewResultContent td,
+#reviewResultContent th {
+    padding: 10px;
+    border: 1px solid #E5D6C3;
+    vertical-align: top;
+}
+
+#reviewResultContent tr:nth-child(even) {
+    background: #FBF7EF;
+}
+
+.dashboard-footer {
+    color: #76695D;
+}
+
+@media (max-width: 768px) {
+    #reviewResultContent {
+        overflow-x: auto;
+    }
+
+    #reviewResultContent table {
+        min-width: 650px;
+    }
+}
+
+
+/* CODELEDGER — DARK TEAL CODE SUBMISSION */
+.submit-banner {
+    background: linear-gradient(120deg, rgba(1,0,1,.97), rgba(19,51,54,.97)) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    box-shadow: 0 12px 30px rgba(1,0,1,.45) !important;
+}
+
+.submit-banner h3,
+.submit-banner p {
+    color: #FFFFFF !important;
+}
+
+.submit-card,
+#reviewResult.submit-card {
+    background: rgba(1,0,1,.96) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 16px !important;
+    box-shadow: 0 12px 30px rgba(1,0,1,.48) !important;
+}
+
+.form-section {
+    border-bottom-color: rgba(54,125,138,.35) !important;
+}
+
+.form-section h4,
+.form-label,
+.upload-area h5,
+.upload-area p,
+.upload-area small,
+.editor-heading h4,
+.editor-heading p {
+    color: #FFFFFF !important;
+}
+
+.form-control,
+.form-select,
+.code-review-form input,
+.code-review-form select {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.form-control::placeholder,
+.form-select::placeholder,
+.code-editor textarea::placeholder {
+    color: rgba(255,255,255,.58) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+    box-shadow: 0 0 0 3px rgba(54,125,138,.22) !important;
+}
+
+.form-select option {
+    background: #133336;
+    color: #FFFFFF;
+}
+
+.editor-language,
+.review-options label {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+}
+
+.code-editor,
+.code-editor textarea {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+}
+
+.editor-toolbar,
+.editor-footer {
+    background: #133336 !important;
+    color: rgba(255,255,255,.8) !important;
+}
+
+.editor-title,
+.editor-footer span {
+    color: rgba(255,255,255,.8) !important;
+}
+
+/* Keep editor decorations within the approved palette */
+.editor-dot.red,
+.editor-dot.yellow,
+.editor-dot.green {
+    background: #367D8A !important;
+}
+
+.upload-area {
+    background: rgba(19,51,54,.65) !important;
+    border: 2px dashed #367D8A !important;
+}
+
+.upload-area:hover {
+    background: rgba(40,95,107,.45) !important;
+    border-color: #FFFFFF !important;
+}
+
+.upload-icon {
+    color: #367D8A !important;
+}
+
+.browse-btn,
+.review-btn {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.browse-btn:hover,
+.review-btn:hover {
+    background: #367D8A !important;
+}
+
+.clear-btn {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+}
+
+.clear-btn:hover {
+    background: #285F6B !important;
+}
+
+
+/* CREATE PROJECT ROW — ALIGNMENT REFINEMENT */
+.submit-code-page .form-section .mt-3 > .form-label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.submit-code-page #newProjectName,
+.submit-code-page #newProjectDescription {
+    width: 100%;
+    height: 46px;
+    min-height: 46px;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 13px;
+}
+
+.submit-code-page .mt-3 > .row.g-2 {
+    align-items: stretch;
+    row-gap: 12px !important;
+}
+
+.submit-code-page .mt-3 > .row.g-2 > div {
+    display: flex;
+    min-width: 0;
+}
+
+.submit-code-page #createProjectButton {
+    width: 100%;
+    height: 46px;
+    min-height: 46px;
+    align-self: stretch;
+    margin: 0;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.submit-code-page #createProjectButton:hover {
+    background: #367D8A !important;
+}
+
+.submit-code-page #projectStatus {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+@media (max-width: 767px) {
+    .submit-code-page .mt-3 > .row.g-2 > div {
+        width: 100%;
+    }
+}
+
+/* Match the Create Project label to the existing form labels */
+.submit-code-page label[for="newProjectName"] {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    letter-spacing: normal !important;
+    color: #FFFFFF !important;
+    margin-bottom: 10px !important;
+}
+
+/* FINAL FIX: Match "Or create a new project" to the labels above */
+.submit-code-page .form-section .mt-3 > label[for="newProjectName"] {
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    line-height: inherit !important;
+    letter-spacing: normal !important;
+    color: #FFFFFF !important;
+}
+
+/* Match all project and language field typography */
+.submit-code-page #projectId,
+.submit-code-page #language,
+.submit-code-page #newProjectName,
+.submit-code-page #newProjectDescription {
+    font-family: inherit !important;
+    font-size: 1rem !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+}
+
+.submit-code-page #newProjectName::placeholder,
+.submit-code-page #newProjectDescription::placeholder {
+    font-family: inherit !important;
+    font-size: 1rem !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* Match Create button text size with all form fields */
+.submit-code-page #createProjectButton {
+    font-family: inherit !important;
+    font-size: 1rem !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+}

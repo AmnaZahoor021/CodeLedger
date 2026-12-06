@@ -1,0 +1,2353 @@
+/* =========================================================
+   CODELEDGER SHARED DESIGN SYSTEM
+   Approved palette only:
+   #FFFFFF #367D8A #285F6B #133336 #010001
+   ========================================================= */
+
+:root {
+    --cl-white: #FFFFFF;
+    --cl-teal: #367D8A;
+    --cl-teal-dark: #285F6B;
+    --cl-deep: #133336;
+    --cl-black: #010001;
+    --cl-border: rgba(19, 51, 54, 0.16);
+    --cl-shadow: 0 10px 30px rgba(19, 51, 54, 0.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.dashboard-body {
+    background: var(--cl-white) !important;
+    color: var(--cl-black) !important;
+    font-family: Inter, Manrope, Arial, sans-serif !important;
+}
+
+.dashboard-sidebar {
+    background: var(--cl-deep) !important;
+    color: var(--cl-white) !important;
+    border-right: 1px solid rgba(255,255,255,0.12) !important;
+}
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sidebar-logo .brand-mark {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: var(--cl-teal) !important;
+    color: var(--cl-white) !important;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.sidebar-logo h4 {
+    color: var(--cl-white) !important;
+    font-weight: 800 !important;
+    margin: 0;
+}
+
+.sidebar-label {
+    color: rgba(255,255,255,0.65) !important;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar-link {
+    display: flex !important;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    padding: 10px 13px !important;
+    border-radius: 9px !important;
+    color: rgba(255,255,255,0.85) !important;
+    text-decoration: none !important;
+    transition: background .2s ease, color .2s ease;
+}
+
+.sidebar-link .nav-icon {
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    flex: 0 0 22px;
+    align-items: center;
+    justify-content: center;
+    color: currentColor !important;
+}
+
+.sidebar-link .nav-icon svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    background: var(--cl-teal-dark) !important;
+    color: var(--cl-white) !important;
+}
+
+.sidebar-help {
+    background: rgba(255,255,255,0.07) !important;
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    color: var(--cl-white) !important;
+}
+
+.sidebar-help small {
+    color: rgba(255,255,255,0.72) !important;
+}
+
+.dashboard-main {
+    color: var(--cl-black);
+}
+
+.dashboard-topbar h2,
+.dashboard-topbar h3,
+.dashboard-main h1,
+.dashboard-main h2,
+.dashboard-main h3,
+.dashboard-main h4,
+.dashboard-main h5 {
+    color: var(--cl-black);
+}
+
+.dashboard-topbar p,
+.dashboard-main p {
+    color: var(--cl-deep);
+}
+
+.dashboard-main .dashboard-panel,
+.dashboard-main .stat-card,
+.dashboard-main .bug-table-panel,
+.dashboard-main .bug-summary-card,
+.dashboard-main .review-card,
+.dashboard-main .analytics-panel,
+.dashboard-main .settings-panel {
+    background: var(--cl-white);
+    border: 1px solid var(--cl-border);
+    box-shadow: var(--cl-shadow);
+    border-radius: 14px;
+}
+
+.dashboard-main button,
+.dashboard-main .btn,
+.dashboard-main .primary-btn,
+.dashboard-main .submit-btn {
+    background-color: var(--cl-teal-dark);
+    border-color: var(--cl-teal-dark);
+    color: var(--cl-white);
+}
+
+.dashboard-main button:hover,
+.dashboard-main .btn:hover,
+.dashboard-main .primary-btn:hover,
+.dashboard-main .submit-btn:hover {
+    background-color: var(--cl-deep);
+    border-color: var(--cl-deep);
+    color: var(--cl-white);
+}
+
+.dashboard-main input,
+.dashboard-main select,
+.dashboard-main textarea {
+    color: var(--cl-black);
+    border-color: var(--cl-border);
+}
+
+.dashboard-main input:focus,
+.dashboard-main select:focus,
+.dashboard-main textarea:focus {
+    border-color: var(--cl-teal);
+    box-shadow: 0 0 0 3px rgba(54,125,138,0.15);
+}
+
+/* Authentication pages */
+.auth-body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 15% 15%, rgba(54,125,138,0.28), transparent 42%),
+        linear-gradient(135deg, #133336, #285F6B) !important;
+    color: var(--cl-white) !important;
+}
+
+.auth-card {
+    background: rgba(19,51,54,0.96) !important;
+    border: 1px solid rgba(255,255,255,0.16) !important;
+    box-shadow: 0 24px 70px rgba(1,0,1,0.28) !important;
+    color: var(--cl-white) !important;
+}
+
+.auth-heading h1,
+.auth-heading h2,
+.auth-heading p,
+.auth-card label,
+.auth-card .form-label,
+.auth-footer,
+.auth-switch,
+.signup-terms {
+    color: var(--cl-white) !important;
+}
+
+.auth-card .form-control {
+    background: var(--cl-white) !important;
+    color: var(--cl-black) !important;
+    border: 1px solid rgba(255,255,255,0.35) !important;
+}
+
+.auth-card .form-control::placeholder {
+    color: rgba(1,0,1,0.55) !important;
+}
+
+.auth-card .form-control:focus {
+    border-color: var(--cl-teal) !important;
+    box-shadow: 0 0 0 3px rgba(54,125,138,0.3) !important;
+}
+
+.auth-btn {
+    background: var(--cl-teal) !important;
+    color: var(--cl-white) !important;
+}
+
+.auth-btn:hover {
+    background: var(--cl-teal-dark) !important;
+}
+
+.auth-card a {
+    color: #FFFFFF !important;
+    text-decoration-color: var(--cl-teal);
+}
+
+@media (max-width: 768px) {
+    .sidebar-link {
+        min-height: 42px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+/* =========================================================
+   CODELEDGER DASHBOARD PREMIUM WORKSPACE
+   Approved palette only:
+   #FFFFFF #367D8A #285F6B #133336 #010001
+   ========================================================= */
+
+.dashboard-body {
+    min-height: 100vh !important;
+    background:
+        linear-gradient(
+            115deg,
+            rgba(1,0,1,0.91),
+            rgba(19,51,54,0.88)
+        ),
+        url("../images/codeledger_main_background.jpeg") center / cover fixed !important;
+    color: #FFFFFF !important;
+    font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+    letter-spacing: 0.01em;
+}
+
+.dashboard-sidebar {
+    background:
+        linear-gradient(
+            180deg,
+            rgba(19,51,54,0.91),
+            rgba(1,0,1,0.94)
+        ),
+        url("../images/codeledger_sidebar_background") center / cover !important;
+    border-right: 1px solid rgba(54,125,138,0.42) !important;
+    box-shadow: 8px 0 35px rgba(1,0,1,0.28) !important;
+}
+
+.dashboard-main {
+    background: transparent !important;
+    color: #FFFFFF !important;
+    padding: 34px clamp(20px, 3vw, 48px) !important;
+}
+
+.dashboard-main h1,
+.dashboard-main h2,
+.dashboard-main h3,
+.dashboard-main h4,
+.dashboard-main h5,
+.dashboard-main strong,
+.dashboard-main label,
+.dashboard-main th,
+.dashboard-main td,
+.dashboard-main p,
+.dashboard-main small,
+.dashboard-main span {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.dashboard-main h1,
+.dashboard-main h2,
+.dashboard-main h3,
+.dashboard-main h4,
+.dashboard-main h5 {
+    color: #FFFFFF !important;
+    font-weight: 650 !important;
+    letter-spacing: -0.025em;
+}
+
+.dashboard-main p,
+.dashboard-main small,
+.dashboard-main .breadcrumb-text,
+.dashboard-main .dashboard-footer {
+    color: rgba(255,255,255,0.78) !important;
+}
+
+.dashboard-topbar {
+    margin-bottom: 28px !important;
+}
+
+.dashboard-topbar h2 {
+    font-size: clamp(25px, 2.4vw, 34px) !important;
+    margin: 8px 0 !important;
+}
+
+.dashboard-topbar p {
+    font-size: 14px !important;
+}
+
+.dashboard-user {
+    background: rgba(19,51,54,0.78) !important;
+    border: 1px solid rgba(54,125,138,0.42) !important;
+    border-radius: 14px !important;
+    padding: 10px 15px !important;
+}
+
+.dashboard-user h6 {
+    color: #FFFFFF !important;
+    font-weight: 650 !important;
+}
+
+.user-avatar {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-welcome {
+    background:
+        linear-gradient(110deg, rgba(19,51,54,0.97), rgba(40,95,107,0.82)) !important;
+    border: 1px solid rgba(54,125,138,0.55) !important;
+    border-radius: 20px !important;
+    padding: clamp(25px, 3vw, 40px) !important;
+    margin-bottom: 26px !important;
+    box-shadow: 0 18px 48px rgba(1,0,1,0.25) !important;
+}
+
+.dashboard-welcome h3 {
+    font-size: clamp(23px, 2.5vw, 32px) !important;
+    margin: 12px 0 !important;
+}
+
+.dashboard-welcome p {
+    max-width: 620px;
+    line-height: 1.7;
+}
+
+.welcome-tag {
+    color: #FFFFFF !important;
+    font-size: 11px !important;
+    font-weight: 750 !important;
+    letter-spacing: 0.15em !important;
+}
+
+.dashboard-primary-btn {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    border-radius: 11px !important;
+    padding: 13px 20px !important;
+    font-weight: 650 !important;
+    text-decoration: none !important;
+    transition: transform .2s ease, background .2s ease !important;
+}
+
+.dashboard-primary-btn:hover {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    transform: translateY(-2px);
+}
+
+.dashboard-stats {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+    margin: 0 0 26px !important;
+}
+
+.dashboard-main .stat-card {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+    min-width: 0;
+    padding: 22px !important;
+    background: rgba(19,51,54,0.91) !important;
+    border: 1px solid rgba(54,125,138,0.38) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 12px 30px rgba(1,0,1,0.19) !important;
+    transition: transform .2s ease, border-color .2s ease !important;
+}
+
+.dashboard-main .stat-card:hover {
+    transform: translateY(-3px);
+    border-color: #367D8A !important;
+}
+
+.stat-icon {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 46px !important;
+    height: 46px !important;
+    flex: 0 0 46px;
+    border-radius: 13px !important;
+    background: rgba(54,125,138,0.22) !important;
+    color: #FFFFFF !important;
+}
+
+.stat-icon svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.stat-icon.purple,
+.stat-icon.red,
+.stat-icon.orange,
+.stat-icon.yellow,
+.stat-icon.blue,
+.stat-icon.green {
+    background: rgba(54,125,138,0.22) !important;
+    color: #FFFFFF !important;
+}
+
+.stat-card p {
+    font-size: 12px !important;
+    margin: 0 0 7px !important;
+}
+
+.stat-card h3 {
+    font-size: 27px !important;
+    margin: 0 0 4px !important;
+    color: #FFFFFF !important;
+}
+
+.stat-card small {
+    font-size: 11px !important;
+}
+
+.dashboard-main .dashboard-panel {
+    background: rgba(19,51,54,0.94) !important;
+    border: 1px solid rgba(54,125,138,0.38) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 16px 38px rgba(1,0,1,0.23) !important;
+    padding: 24px !important;
+    margin-bottom: 24px !important;
+    color: #FFFFFF !important;
+}
+
+.section-heading {
+    margin-bottom: 20px !important;
+}
+
+.section-heading h3 {
+    font-size: 19px !important;
+    margin-bottom: 6px !important;
+}
+
+.section-heading p {
+    font-size: 13px !important;
+}
+
+.panel-badge,
+.health-badge {
+    background: rgba(54,125,138,0.25) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(54,125,138,0.6) !important;
+    border-radius: 30px !important;
+    padding: 8px 13px !important;
+    font-size: 11px !important;
+    font-weight: 650 !important;
+}
+
+.dashboard-table {
+    --bs-table-bg: transparent;
+    --bs-table-color: #FFFFFF;
+    --bs-table-border-color: rgba(255,255,255,0.13);
+    margin-bottom: 0 !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-table thead th {
+    background: rgba(40,95,107,0.68) !important;
+    color: #FFFFFF !important;
+    border-color: rgba(255,255,255,0.14) !important;
+    padding: 14px 13px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    white-space: nowrap;
+}
+
+.dashboard-table tbody td {
+    background: transparent !important;
+    color: #FFFFFF !important;
+    border-color: rgba(255,255,255,0.11) !important;
+    padding: 15px 13px !important;
+    font-size: 13px !important;
+    vertical-align: middle;
+}
+
+.dashboard-table tbody tr {
+    transition: background .18s ease;
+}
+
+.dashboard-table tbody tr:hover td {
+    background: rgba(54,125,138,0.18) !important;
+}
+
+.health-score h2 {
+    color: #FFFFFF !important;
+    font-size: 38px !important;
+}
+
+.health-score h2 span {
+    color: rgba(255,255,255,0.7) !important;
+    font-size: 16px !important;
+}
+
+.health-circle {
+    background: rgba(54,125,138,0.18) !important;
+    border-color: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.health-item span,
+.health-item strong,
+.health-item p {
+    color: #FFFFFF !important;
+}
+
+.health-progress {
+    background: rgba(255,255,255,0.13) !important;
+}
+
+.health-progress > div {
+    background: #367D8A !important;
+}
+
+.view-all-link {
+    color: #FFFFFF !important;
+    font-weight: 650 !important;
+    text-decoration-color: #367D8A !important;
+}
+
+.empty-state h4 {
+    color: #FFFFFF !important;
+}
+
+.empty-state-icon {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: rgba(54,125,138,0.22);
+}
+
+.empty-state-icon svg {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: #FFFFFF;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.dashboard-main a:focus-visible,
+.dashboard-main button:focus-visible {
+    outline: 2px solid #FFFFFF !important;
+    outline-offset: 3px;
+}
+
+#dashboardNotice {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+@media (max-width: 1000px) {
+    .dashboard-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-main {
+        padding: 22px 15px !important;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr !important;
+    }
+
+    .dashboard-main .dashboard-panel {
+        padding: 17px !important;
+    }
+
+    .dashboard-welcome {
+        align-items: flex-start;
+        gap: 20px;
+    }
+}
+
+/* =========================================================
+   CODELEDGER DARK DASHBOARD REDESIGN
+   Approved palette only:
+   #FFFFFF #367D8A #285F6B #133336 #010001
+   ========================================================= */
+
+.dashboard-body {
+    min-height: 100vh !important;
+    background:
+        linear-gradient(
+            rgba(1, 0, 1, 0.76),
+            rgba(1, 0, 1, 0.86)
+        ),
+        url("../images/codeledger_main_background.jpeg")
+        center / cover fixed no-repeat !important;
+    color: #FFFFFF !important;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+    letter-spacing: 0.01em;
+}
+
+.dashboard-sidebar {
+    background:
+        linear-gradient(
+            rgba(19, 51, 54, 0.88),
+            rgba(1, 0, 1, 0.94)
+        ),
+        url("../images/codeledger_sidebar_background")
+        center / cover no-repeat !important;
+    color: #FFFFFF !important;
+    border-right: 1px solid rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main {
+    background: transparent !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main h1,
+.dashboard-main h2,
+.dashboard-main h3,
+.dashboard-main h4,
+.dashboard-main h5,
+.dashboard-main h6,
+.dashboard-main strong,
+.dashboard-main label,
+.dashboard-main th {
+    color: #FFFFFF !important;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+    font-weight: 650 !important;
+}
+
+.dashboard-main p,
+.dashboard-main small,
+.dashboard-main .breadcrumb-text,
+.dashboard-main .section-heading p {
+    color: rgba(255,255,255,0.76) !important;
+}
+
+.dashboard-main .dashboard-panel,
+.dashboard-main .stat-card,
+.dashboard-main .dashboard-welcome {
+    background: rgba(19,51,54,0.94) !important;
+    border: 1px solid rgba(54,125,138,0.48) !important;
+    box-shadow: 0 14px 36px rgba(1,0,1,0.35) !important;
+    border-radius: 16px !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .dashboard-table,
+.dashboard-main .dashboard-table thead,
+.dashboard-main .dashboard-table tbody,
+.dashboard-main .dashboard-table tr,
+.dashboard-main .dashboard-table td {
+    background: transparent !important;
+    color: #FFFFFF !important;
+    border-color: rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main .dashboard-table th {
+    background: rgba(40,95,107,0.58) !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .dashboard-table tbody tr:hover {
+    background: rgba(54,125,138,0.16) !important;
+}
+
+.dashboard-main .stat-card {
+    transition: transform 180ms ease, border-color 180ms ease,
+                background 180ms ease !important;
+}
+
+.dashboard-main .stat-card:hover {
+    transform: translateY(-3px);
+    border-color: #367D8A !important;
+    background: rgba(40,95,107,0.94) !important;
+}
+
+.dashboard-main .stat-icon {
+    background: rgba(54,125,138,0.24) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(54,125,138,0.5) !important;
+}
+
+.dashboard-main .dashboard-primary-btn,
+.dashboard-main .view-all-link {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    text-decoration: none !important;
+}
+
+.dashboard-main .dashboard-primary-btn:hover,
+.dashboard-main .view-all-link:hover {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .health-circle {
+    background: rgba(54,125,138,0.2) !important;
+    border-color: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .health-progress {
+    background: rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main .health-progress > div {
+    background: #367D8A !important;
+}
+
+.dashboard-main input,
+.dashboard-main select,
+.dashboard-main textarea {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+}
+
+.dashboard-main input::placeholder,
+.dashboard-main textarea::placeholder {
+    color: rgba(255,255,255,0.55) !important;
+}
+
+.dashboard-main a {
+    color: #FFFFFF;
+}
+
+.dashboard-main a:hover {
+    color: #367D8A;
+}
+
+.dashboard-main .empty-state {
+    color: #FFFFFF !important;
+}
+
+@media (max-width: 768px) {
+    .dashboard-body {
+        background-attachment: scroll !important;
+    }
+
+    .dashboard-sidebar {
+        background-position: center top !important;
+    }
+}
+
+/* =========================================================
+   CODELEDGER DARK DASHBOARD REDESIGN
+   Approved palette only:
+   #FFFFFF #367D8A #285F6B #133336 #010001
+   ========================================================= */
+
+.dashboard-body {
+    min-height: 100vh !important;
+    background:
+        linear-gradient(
+            rgba(1, 0, 1, 0.76),
+            rgba(1, 0, 1, 0.86)
+        ),
+        url("../images/codeledger_main_background.jpeg")
+        center / cover fixed no-repeat !important;
+    color: #FFFFFF !important;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+    letter-spacing: 0.01em;
+}
+
+.dashboard-sidebar {
+    background:
+        linear-gradient(
+            rgba(19, 51, 54, 0.88),
+            rgba(1, 0, 1, 0.94)
+        ),
+        url("../images/codeledger_sidebar_background")
+        center / cover no-repeat !important;
+    color: #FFFFFF !important;
+    border-right: 1px solid rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main {
+    background: transparent !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main h1,
+.dashboard-main h2,
+.dashboard-main h3,
+.dashboard-main h4,
+.dashboard-main h5,
+.dashboard-main h6,
+.dashboard-main strong,
+.dashboard-main label,
+.dashboard-main th {
+    color: #FFFFFF !important;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+    font-weight: 650 !important;
+}
+
+.dashboard-main p,
+.dashboard-main small,
+.dashboard-main .breadcrumb-text,
+.dashboard-main .section-heading p {
+    color: rgba(255,255,255,0.76) !important;
+}
+
+.dashboard-main .dashboard-panel,
+.dashboard-main .stat-card,
+.dashboard-main .dashboard-welcome {
+    background: rgba(19,51,54,0.94) !important;
+    border: 1px solid rgba(54,125,138,0.48) !important;
+    box-shadow: 0 14px 36px rgba(1,0,1,0.35) !important;
+    border-radius: 16px !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .dashboard-table,
+.dashboard-main .dashboard-table thead,
+.dashboard-main .dashboard-table tbody,
+.dashboard-main .dashboard-table tr,
+.dashboard-main .dashboard-table td {
+    background: transparent !important;
+    color: #FFFFFF !important;
+    border-color: rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main .dashboard-table th {
+    background: rgba(40,95,107,0.58) !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .dashboard-table tbody tr:hover {
+    background: rgba(54,125,138,0.16) !important;
+}
+
+.dashboard-main .stat-card {
+    transition: transform 180ms ease, border-color 180ms ease,
+                background 180ms ease !important;
+}
+
+.dashboard-main .stat-card:hover {
+    transform: translateY(-3px);
+    border-color: #367D8A !important;
+    background: rgba(40,95,107,0.94) !important;
+}
+
+.dashboard-main .stat-icon {
+    background: rgba(54,125,138,0.24) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(54,125,138,0.5) !important;
+}
+
+.dashboard-main .dashboard-primary-btn,
+.dashboard-main .view-all-link {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    text-decoration: none !important;
+}
+
+.dashboard-main .dashboard-primary-btn:hover,
+.dashboard-main .view-all-link:hover {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .health-circle {
+    background: rgba(54,125,138,0.2) !important;
+    border-color: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .health-progress {
+    background: rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main .health-progress > div {
+    background: #367D8A !important;
+}
+
+.dashboard-main input,
+.dashboard-main select,
+.dashboard-main textarea {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+}
+
+.dashboard-main input::placeholder,
+.dashboard-main textarea::placeholder {
+    color: rgba(255,255,255,0.55) !important;
+}
+
+.dashboard-main a {
+    color: #FFFFFF;
+}
+
+.dashboard-main a:hover {
+    color: #367D8A;
+}
+
+.dashboard-main .empty-state {
+    color: #FFFFFF !important;
+}
+
+@media (max-width: 768px) {
+    .dashboard-body {
+        background-attachment: scroll !important;
+    }
+
+    .dashboard-sidebar {
+        background-position: center top !important;
+    }
+}
+
+/* =========================================================
+   CODELEDGER DARK DASHBOARD REDESIGN
+   Approved palette only:
+   #FFFFFF #367D8A #285F6B #133336 #010001
+   ========================================================= */
+
+.dashboard-body {
+    min-height: 100vh !important;
+    background:
+        linear-gradient(
+            rgba(1, 0, 1, 0.76),
+            rgba(1, 0, 1, 0.86)
+        ),
+        url("../images/codeledger_main_background.jpeg")
+        center / cover fixed no-repeat !important;
+    color: #FFFFFF !important;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+    letter-spacing: 0.01em;
+}
+
+.dashboard-sidebar {
+    background:
+        linear-gradient(
+            rgba(19, 51, 54, 0.88),
+            rgba(1, 0, 1, 0.94)
+        ),
+        url("../images/codeledger_sidebar_background")
+        center / cover no-repeat !important;
+    color: #FFFFFF !important;
+    border-right: 1px solid rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main {
+    background: transparent !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main h1,
+.dashboard-main h2,
+.dashboard-main h3,
+.dashboard-main h4,
+.dashboard-main h5,
+.dashboard-main h6,
+.dashboard-main strong,
+.dashboard-main label,
+.dashboard-main th {
+    color: #FFFFFF !important;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+    font-weight: 650 !important;
+}
+
+.dashboard-main p,
+.dashboard-main small,
+.dashboard-main .breadcrumb-text,
+.dashboard-main .section-heading p {
+    color: rgba(255,255,255,0.76) !important;
+}
+
+.dashboard-main .dashboard-panel,
+.dashboard-main .stat-card,
+.dashboard-main .dashboard-welcome {
+    background: rgba(19,51,54,0.94) !important;
+    border: 1px solid rgba(54,125,138,0.48) !important;
+    box-shadow: 0 14px 36px rgba(1,0,1,0.35) !important;
+    border-radius: 16px !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .dashboard-table,
+.dashboard-main .dashboard-table thead,
+.dashboard-main .dashboard-table tbody,
+.dashboard-main .dashboard-table tr,
+.dashboard-main .dashboard-table td {
+    background: transparent !important;
+    color: #FFFFFF !important;
+    border-color: rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main .dashboard-table th {
+    background: rgba(40,95,107,0.58) !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .dashboard-table tbody tr:hover {
+    background: rgba(54,125,138,0.16) !important;
+}
+
+.dashboard-main .stat-card {
+    transition: transform 180ms ease, border-color 180ms ease,
+                background 180ms ease !important;
+}
+
+.dashboard-main .stat-card:hover {
+    transform: translateY(-3px);
+    border-color: #367D8A !important;
+    background: rgba(40,95,107,0.94) !important;
+}
+
+.dashboard-main .stat-icon {
+    background: rgba(54,125,138,0.24) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(54,125,138,0.5) !important;
+}
+
+.dashboard-main .dashboard-primary-btn,
+.dashboard-main .view-all-link {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    text-decoration: none !important;
+}
+
+.dashboard-main .dashboard-primary-btn:hover,
+.dashboard-main .view-all-link:hover {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .health-circle {
+    background: rgba(54,125,138,0.2) !important;
+    border-color: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-main .health-progress {
+    background: rgba(255,255,255,0.14) !important;
+}
+
+.dashboard-main .health-progress > div {
+    background: #367D8A !important;
+}
+
+.dashboard-main input,
+.dashboard-main select,
+.dashboard-main textarea {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+}
+
+.dashboard-main input::placeholder,
+.dashboard-main textarea::placeholder {
+    color: rgba(255,255,255,0.55) !important;
+}
+
+.dashboard-main a {
+    color: #FFFFFF;
+}
+
+.dashboard-main a:hover {
+    color: #367D8A;
+}
+
+.dashboard-main .empty-state {
+    color: #FFFFFF !important;
+}
+
+@media (max-width: 768px) {
+    .dashboard-body {
+        background-attachment: scroll !important;
+    }
+
+    .dashboard-sidebar {
+        background-position: center top !important;
+    }
+}
+
+/* FIXED BACKGROUNDS — CONTENT SCROLLS, BACKGROUNDS STAY STILL */
+html {
+    min-height: 100%;
+}
+
+.dashboard-body {
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center center !important;
+}
+
+.dashboard-sidebar {
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: left top !important;
+}
+
+@media (max-width: 768px) {
+    .dashboard-body,
+    .dashboard-sidebar {
+        background-attachment: fixed !important;
+    }
+}
+
+
+
+/* FINAL SHARED SIDEBAR ICON COLOUR — APPROVED PALETTE */
+.sidebar-link .nav-icon,
+.sidebar-link:hover .nav-icon,
+.sidebar-link.active .nav-icon {
+    color: #010001 !important;
+}
+
+.sidebar-link .nav-icon svg {
+    stroke: #010001 !important;
+}
+
+.dashboard-user[hidden] {
+    display: none !important;
+}
+
+/* SIDEBAR ICONS — BLACK BACKGROUND, WHITE SYMBOLS */
+.sidebar-link .nav-icon,
+.sidebar-link:hover .nav-icon,
+.sidebar-link.active .nav-icon {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 7px !important;
+}
+
+.sidebar-link .nav-icon svg,
+.sidebar-link:hover .nav-icon svg,
+.sidebar-link.active .nav-icon svg {
+    stroke: #FFFFFF !important;
+    color: #FFFFFF !important;
+}
+
+/* CODELEDGER SITE-WIDE COMPONENT STANDARDIZATION */
+
+/* Cards and panels */
+.dashboard-body:not(.submit-code-page) .dashboard-main :is(.history-card,.history-table-section,.analytics-panel,
+.bug-report-card,.bug-details-card,.bug-detail-card,.settings-card,
+.settings-panel,.submit-card,.submit-section,.form-section,.review-card,.report-card) {
+    background: rgba(1,0,1,.94) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 14px !important;
+    box-shadow: 0 8px 24px rgba(1,0,1,.22) !important;
+}
+
+/* Tables */
+.dashboard-body:not(.submit-code-page) .dashboard-main table,
+.dashboard-body:not(.submit-code-page) .dashboard-main .table {
+    --bs-table-bg: #010001;
+    --bs-table-color: #FFFFFF;
+    --bs-table-border-color: #285F6B;
+    --bs-table-hover-bg: #133336;
+    --bs-table-hover-color: #FFFFFF;
+    background: #010001 !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-main table thead th,
+.dashboard-body:not(.submit-code-page) .dashboard-main .table thead th {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-main table tbody td,
+.dashboard-body:not(.submit-code-page) .dashboard-main .table tbody td {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border-color: rgba(54,125,138,.45) !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-main table tbody tr:hover td,
+.dashboard-body:not(.submit-code-page) .dashboard-main .table tbody tr:hover td {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+}
+
+/* Search, filters and form fields */
+.dashboard-body:not(.submit-code-page) .dashboard-main :is(input,select,textarea,.form-control,.form-select) {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 8px !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-main :is(input,select,textarea,.form-control,.form-select)::placeholder {
+    color: rgba(255,255,255,.62) !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-main :is(input,select,textarea,.form-control,.form-select):focus {
+    border-color: #367D8A !important;
+    box-shadow: 0 0 0 3px rgba(54,125,138,.22) !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-main select option {
+    background: #010001;
+    color: #FFFFFF;
+}
+
+/* Buttons and status badges */
+.dashboard-body:not(.submit-code-page) .dashboard-main :is(.view-review-btn,.btn-primary,.primary-btn,.submit-btn,.filter-btn,.action-btn) {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-main :is(.view-review-btn,.btn-primary,.primary-btn,.submit-btn,.filter-btn,.action-btn):hover {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-main :is(.status-completed,.status-pending,.review-status) {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+/* Equal-size, centred sidebar icon tiles */
+.dashboard-sidebar .sidebar-link {
+    align-items: center !important;
+}
+
+.dashboard-sidebar .sidebar-link .nav-icon {
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    flex: 0 0 34px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+    box-sizing: border-box !important;
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 8px !important;
+}
+
+.dashboard-sidebar .sidebar-link .nav-icon svg {
+    display: block !important;
+    width: 19px !important;
+    height: 19px !important;
+    margin: 0 auto !important;
+    stroke: #FFFFFF !important;
+    color: #FFFFFF !important;
+}
+
+/* RESTORE ORIGINAL SIDEBAR BACKGROUND ACROSS DASHBOARD PAGES */
+.dashboard-sidebar {
+    background:
+        linear-gradient(rgba(1,0,1,.35), rgba(1,0,1,.55)),
+        url("../images/codeledger_sidebar_background") center center / cover no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+/* FINAL: LOGIN/SIGNUP IMAGE ON DASHBOARD SIDEBARS ONLY */
+.dashboard-sidebar {
+    background:
+        linear-gradient(rgba(1,0,1,.35), rgba(1,0,1,.55)),
+        url("../images/codeledger_main_background.jpeg") center center / cover no-repeat !important;
+    background-attachment: scroll !important;
+}
+
+
+/* DASHBOARD STATISTICS — PROFESSIONAL METRIC CARDS */
+.dashboard-body .dashboard-stats {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+    margin: 24px 0 30px !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    gap: 0 !important;
+    min-width: 0 !important;
+    min-height: 158px !important;
+    padding: 23px 22px !important;
+    background: rgba(1,0,1,.88) !important;
+    border: 1px solid rgba(54,125,138,.65) !important;
+    border-radius: 13px !important;
+    box-shadow: 0 7px 20px rgba(1,0,1,.22) !important;
+    transition: border-color .2s ease, transform .2s ease, background .2s ease !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card:hover {
+    background: rgba(19,51,54,.96) !important;
+    border-color: #367D8A !important;
+    transform: translateY(-3px) !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card p {
+    order: 1 !important;
+    margin: 0 48px 12px 0 !important;
+    color: rgba(255,255,255,.78) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    letter-spacing: .15px !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card h3 {
+    order: 2 !important;
+    margin: 0 0 7px !important;
+    color: #FFFFFF !important;
+    font-size: 34px !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card small {
+    order: 3 !important;
+    color: rgba(255,255,255,.58) !important;
+    font-size: 11px !important;
+    line-height: 1.5 !important;
+}
+
+.dashboard-body .dashboard-stats .stat-icon {
+    position: absolute !important;
+    top: 19px !important;
+    right: 19px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    padding: 0 !important;
+    border: 1px solid rgba(54,125,138,.65) !important;
+    border-radius: 9px !important;
+    background: rgba(19,51,54,.9) !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .dashboard-stats .stat-icon svg {
+    display: block !important;
+    width: 20px !important;
+    height: 20px !important;
+    fill: none !important;
+    stroke: #FFFFFF !important;
+    stroke-width: 1.7 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+}
+
+@media (max-width: 1100px) {
+    .dashboard-body .dashboard-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 560px) {
+    .dashboard-body .dashboard-stats {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+    }
+
+    .dashboard-body .dashboard-stats .stat-card {
+        min-height: 140px !important;
+    }
+}
+
+/* BUG REPORTS + SETTINGS — NAVY / CYAN / PURPLE THEME */
+
+.dashboard-body .bug-page-banner,
+.dashboard-body .settings-intro {
+    background:
+        radial-gradient(circle at 86% 15%, rgba(110,91,255,.30), transparent 34%),
+        linear-gradient(120deg, #17112F, #25205A 55%, #123B4A) !important;
+    border: 1px solid rgba(91,192,210,.48) !important;
+    box-shadow: 0 12px 30px rgba(1,0,1,.30) !important;
+}
+
+.dashboard-body .bug-page-banner :is(h3,p),
+.dashboard-body .settings-intro :is(h3,p) {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .bug-banner-icon,
+.dashboard-body .settings-intro-icon {
+    color: #8BE9F2 !important;
+}
+
+.dashboard-body :is(.bug-summary-card,.bug-table-panel,.settings-panel) {
+    background: rgba(7,12,27,.94) !important;
+    border: 1px solid rgba(54,125,138,.62) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 8px 24px rgba(1,0,1,.28) !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .bug-summary-card:hover {
+    border-color: #7B72FF !important;
+    box-shadow: 0 12px 28px rgba(54,125,138,.20) !important;
+}
+
+.dashboard-body :is(.bug-summary-card h3,.bug-panel-heading h3,.bug-title,
+.empty-bug-message h4,.settings-heading h3,.settings-field label) {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body :is(.bug-summary-card span,.bug-summary-card small,
+.bug-panel-heading p,.bug-category,.bug-table-footer,
+.empty-bug-message p,.settings-heading p,.settings-help-text) {
+    color: rgba(226,239,245,.72) !important;
+}
+
+.dashboard-body .demo-label {
+    background: rgba(123,114,255,.20) !important;
+    color: #C9C5FF !important;
+    border: 1px solid rgba(123,114,255,.45) !important;
+}
+
+.dashboard-body :is(.bug-search,.bug-controls select,
+.settings-field input,.settings-field select,.settings-field textarea) {
+    background: #080D1B !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(54,125,138,.72) !important;
+    border-radius: 9px !important;
+}
+
+.dashboard-body :is(.bug-search span,.settings-icon) {
+    color: #73DCE8 !important;
+}
+
+.dashboard-body :is(.bug-search input,.settings-field input,
+.settings-field textarea)::placeholder {
+    color: rgba(220,232,240,.48) !important;
+}
+
+.dashboard-body :is(.bug-search:focus-within,.bug-controls select:focus,
+.settings-field input:focus,.settings-field select:focus,
+.settings-field textarea:focus) {
+    border-color: #73DCE8 !important;
+    box-shadow: 0 0 0 3px rgba(54,125,138,.22) !important;
+    outline: none !important;
+}
+
+.dashboard-body .settings-icon {
+    background: rgba(54,125,138,.18) !important;
+    border: 1px solid rgba(54,125,138,.45) !important;
+}
+
+.dashboard-body .bug-table th {
+    background: #131C32 !important;
+    color: #A8EAF0 !important;
+    border-bottom: 1px solid rgba(54,125,138,.65) !important;
+}
+
+.dashboard-body .bug-table td {
+    background: transparent !important;
+    color: rgba(245,249,255,.88) !important;
+    border-bottom: 1px solid rgba(54,125,138,.22) !important;
+}
+
+.dashboard-body .bug-table tbody tr:hover {
+    background: rgba(54,125,138,.13) !important;
+}
+
+.dashboard-body .view-bug-btn {
+    background: linear-gradient(120deg,#5146C8,#285F6B) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(115,220,232,.55) !important;
+}
+
+.dashboard-body .view-bug-btn:hover {
+    background: linear-gradient(120deg,#675CF0,#367D8A) !important;
+    color: #FFFFFF !important;
+    border-color: #8BE9F2 !important;
+}
+
+.dashboard-body .settings-security-note {
+    background: rgba(54,125,138,.14) !important;
+    border: 1px solid rgba(115,220,232,.38) !important;
+    color: #BCECF1 !important;
+}
+
+.dashboard-body .settings-message.success {
+    background: rgba(35,130,82,.18) !important;
+    color: #9AE6B4 !important;
+    border: 1px solid rgba(74,190,125,.45) !important;
+}
+
+.dashboard-body .settings-message.error {
+    background: rgba(180,35,50,.18) !important;
+    color: #FFB4B4 !important;
+    border: 1px solid rgba(240,82,82,.48) !important;
+}
+
+.dashboard-body .settings-logout-btn {
+    background: rgba(180,35,50,.16) !important;
+    border: 1px solid rgba(240,82,82,.48) !important;
+    color: #FF9999 !important;
+}
+
+.dashboard-body .settings-logout-btn:hover {
+    background: #A83242 !important;
+    border-color: #F87171 !important;
+    color: #FFFFFF !important;
+}
+
+
+
+/* =====================================================
+   BUG REPORTS + SETTINGS
+   MATCH THE FINAL SUBMIT CODE DARK TEAL THEME
+   ===================================================== */
+
+.dashboard-body:not(.submit-code-page) :is(
+    .bug-page-banner,
+    .settings-intro
+) {
+    background: linear-gradient(
+        120deg,
+        rgba(1,0,1,.97),
+        rgba(19,51,54,.97)
+    ) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 16px !important;
+    box-shadow: 0 12px 30px rgba(1,0,1,.45) !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .bug-page-banner h3,
+    .bug-page-banner p,
+    .settings-intro h3,
+    .settings-intro p,
+    .bug-banner-icon,
+    .settings-intro-icon
+) {
+    color: #FFFFFF !important;
+}
+
+/* Main cards and panels */
+.dashboard-body:not(.submit-code-page) :is(
+    .bug-summary-card,
+    .bug-table-panel,
+    .settings-panel,
+    .settings-account-panel
+) {
+    background: rgba(1,0,1,.96) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 16px !important;
+    box-shadow: 0 12px 30px rgba(1,0,1,.48) !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .bug-summary-card h3,
+    .bug-panel-heading h3,
+    .bug-title,
+    .empty-bug-message h4,
+    .settings-heading h3
+) {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .bug-summary-card span,
+    .bug-summary-card small,
+    .bug-panel-heading p,
+    .bug-category,
+    .bug-table-footer,
+    .empty-bug-message p,
+    .settings-heading p,
+    .settings-help-text,
+    .settings-toggle-row small
+) {
+    color: rgba(255,255,255,.75) !important;
+}
+
+/* Form fields and dropdowns */
+.dashboard-body:not(.submit-code-page) :is(
+    .bug-search,
+    .bug-search input,
+    .bug-controls select,
+    .settings-field input,
+    .settings-field select,
+    .settings-field textarea
+) {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    border-radius: 8px !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .bug-search input,
+    .settings-field input,
+    .settings-field textarea
+)::placeholder {
+    color: rgba(255,255,255,.58) !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .bug-search:focus-within,
+    .bug-controls select:focus,
+    .settings-field input:focus,
+    .settings-field select:focus,
+    .settings-field textarea:focus
+) {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+    box-shadow: 0 0 0 3px rgba(54,125,138,.22) !important;
+    outline: none !important;
+}
+
+.dashboard-body:not(.submit-code-page) select option {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+}
+
+/* Bug report table */
+.dashboard-body:not(.submit-code-page) .bug-table {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+.dashboard-body:not(.submit-code-page) .bug-table th {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+.dashboard-body:not(.submit-code-page) .bug-table td {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border-color: rgba(54,125,138,.45) !important;
+}
+
+.dashboard-body:not(.submit-code-page) .bug-table tbody tr:hover td {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+}
+
+/* Bug severity and status badges */
+.dashboard-body:not(.submit-code-page) :is(
+    .severity-badge,
+    .status-badge
+) {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+/* Buttons */
+.dashboard-body:not(.submit-code-page) :is(
+    .view-bug-btn,
+    .settings-primary-btn,
+    #saveNotifications
+) {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    border-radius: 8px !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .view-bug-btn,
+    .settings-primary-btn,
+    #saveNotifications
+):hover {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+/* Settings icons, toggle and information panels */
+.dashboard-body:not(.submit-code-page) .settings-icon {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) .settings-security-note {
+    background: rgba(19,51,54,.85) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+}
+
+.dashboard-body:not(.submit-code-page) .settings-switch input:checked + span {
+    background: #285F6B !important;
+    border-color: #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) .settings-switch input:checked + span::before {
+    background: #FFFFFF !important;
+}
+
+.dashboard-body:not(.submit-code-page) .settings-logout-btn {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) .settings-logout-btn:hover {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+}
+
+/* Status messages */
+.dashboard-body:not(.submit-code-page) .settings-message {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .settings-message.success,
+    .settings-message.error
+) {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) .empty-bug-message {
+    color: #FFFFFF !important;
+}
+
+
+
+/* =====================================================
+   DASHBOARD - MATCH FINAL SUBMIT CODE DARK TEAL THEME
+   Preserve layout, charts and existing functionality.
+   ===================================================== */
+
+.dashboard-body:not(.submit-code-page) .dashboard-welcome {
+    background: linear-gradient(120deg, rgba(1,0,1,.97), rgba(19,51,54,.97)) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    box-shadow: 0 12px 30px rgba(1,0,1,.45) !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .dashboard-welcome h3,
+    .dashboard-welcome p,
+    .welcome-tag
+) {
+    color: #FFFFFF !important;
+}
+
+/* Statistic cards and dashboard panels */
+.dashboard-body:not(.submit-code-page) :is(
+    .stat-card,
+    .dashboard-panel
+) {
+    background: rgba(1,0,1,.96) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    box-shadow: 0 12px 30px rgba(1,0,1,.4) !important;
+}
+
+.dashboard-body:not(.submit-code-page) .stat-card:hover {
+    border-color: #367D8A !important;
+    box-shadow: 0 14px 32px rgba(40,95,107,.2) !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .dashboard-topbar h2,
+    .section-heading h3,
+    .stat-card h3,
+    .dashboard-panel h3,
+    .health-score h2,
+    .health-item strong
+) {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .dashboard-topbar p,
+    .breadcrumb-text,
+    .section-heading p,
+    .stat-card p,
+    .stat-card small,
+    .health-score p,
+    .health-item span,
+    .table-subtext,
+    .dashboard-footer span
+) {
+    color: rgba(255,255,255,.75) !important;
+}
+
+/* Statistic icons */
+.dashboard-body:not(.submit-code-page) .stat-icon {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .stat-icon.purple,
+    .stat-icon.red,
+    .stat-icon.orange,
+    .stat-icon.yellow,
+    .stat-icon.blue,
+    .stat-icon.green
+) {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+}
+
+/* Dashboard tables */
+.dashboard-body:not(.submit-code-page) .dashboard-table {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-table thead th {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-table tbody td {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border-color: rgba(54,125,138,.4) !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-table tbody tr:hover td {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .dashboard-table strong,
+    .priority-number
+) {
+    color: #FFFFFF !important;
+}
+
+/* Badges and status indicators */
+.dashboard-body:not(.submit-code-page) :is(
+    .panel-badge,
+    .health-badge,
+    .severity-badge,
+    .issue-status,
+    .urgent-badge
+) {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+/* Preserve the health ring and progress layout */
+.dashboard-body:not(.submit-code-page) .health-circle {
+    border-color: #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) .health-progress {
+    background: #133336 !important;
+}
+
+.dashboard-body:not(.submit-code-page) .health-progress div {
+    background: #367D8A !important;
+}
+
+/* Empty states and supporting notices */
+.dashboard-body:not(.submit-code-page) :is(
+    .empty-state,
+    .demo-notice,
+    .reopened-note
+) {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+.dashboard-body:not(.submit-code-page) :is(
+    .empty-state h4,
+    .empty-state p,
+    .empty-state-icon,
+    .demo-notice span,
+    .reopened-note strong
+) {
+    color: #FFFFFF !important;
+}
+
+/* Primary actions and links */
+.dashboard-body:not(.submit-code-page) .dashboard-primary-btn {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-primary-btn:hover {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body:not(.submit-code-page) .view-all-link {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body:not(.submit-code-page) .view-all-link:hover {
+    color: #367D8A !important;
+}
+
+.dashboard-body:not(.submit-code-page) .dashboard-footer {
+    border-color: #285F6B !important;
+}
+
+
+/* Dashboard cards: darker teal */
+.dashboard-body:not(.submit-code-page) .stat-card {
+    background: #285F6B !important;
+}
+
+
+
+
+/* =========================================================
+   CODELEDGER COLLAPSIBLE SIDEBAR
+   Toggle positioned beside the CodeLedger logo
+   ========================================================= */
+
+.dashboard-sidebar {
+    width: 250px;
+    transition: width 0.3s ease;
+}
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+}
+
+.sidebar-logo h4 {
+    white-space: nowrap;
+}
+
+.sidebar-collapse-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    margin-left: auto;
+    padding: 0;
+    border: 1px solid #367D8A;
+    border-radius: 8px;
+    background: #285F6B;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.sidebar-collapse-toggle:hover {
+    background: #367D8A;
+}
+
+.sidebar-collapse-toggle:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 3px;
+}
+
+/* Collapsed sidebar: keep the brand mark and navigation icons */
+body.sidebar-collapsed .dashboard-sidebar {
+    width: 78px !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+body.sidebar-collapsed .sidebar-logo {
+    justify-content: center;
+    gap: 5px;
+    padding-left: 0;
+}
+
+body.sidebar-collapsed .sidebar-logo h4,
+body.sidebar-collapsed .sidebar-label,
+body.sidebar-collapsed .sidebar-link .nav-label,
+body.sidebar-collapsed .sidebar-help {
+    display: none !important;
+}
+
+body.sidebar-collapsed .sidebar-collapse-toggle {
+    width: 28px;
+    height: 30px;
+    margin-left: 0;
+    font-size: 13px;
+}
+
+body.sidebar-collapsed .sidebar-nav {
+    width: 100%;
+}
+
+body.sidebar-collapsed .sidebar-link {
+    justify-content: center;
+    gap: 0;
+    padding: 13px 5px;
+}
+
+body.sidebar-collapsed .sidebar-link .nav-icon {
+    margin: 0;
+}
+
+body.sidebar-collapsed .dashboard-main {
+    margin-left: 78px !important;
+    transition: margin-left 0.3s ease;
+}
+
+/* Keep the expanded layout aligned with the full sidebar */
+body:not(.sidebar-collapsed) .dashboard-main {
+    margin-left: 250px;
+    transition: margin-left 0.3s ease;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .dashboard-sidebar,
+    .dashboard-main,
+    .sidebar-collapse-toggle {
+        transition: none !important;
+    }
+}
+
+/* ===== FINAL CODELEDGER BRAND AND SIDEBAR ARROW ===== */
+
+.dashboard-sidebar .sidebar-logo .brand-mark {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    box-shadow: 0 3px 12px rgba(19, 51, 54, 0.25) !important;
+    font-weight: 800 !important;
+    font-size: 17px !important;
+}
+
+.dashboard-sidebar .sidebar-collapse-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto !important;
+    height: auto !important;
+    min-width: 0 !important;
+    padding: 3px !important;
+    margin-left: auto;
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-size: 14px !important;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.dashboard-sidebar .sidebar-collapse-toggle:hover {
+    color: #52D6A0 !important;
+    background: transparent !important;
+}
+
+body.sidebar-collapsed .dashboard-sidebar {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+}
+
+body.sidebar-collapsed .dashboard-sidebar .sidebar-logo {
+    gap: 2px;
+}
+
+body.sidebar-collapsed .dashboard-sidebar .brand-mark {
+    width: 36px;
+    height: 36px;
+}
+
+body.sidebar-collapsed .dashboard-sidebar .sidebar-collapse-toggle {
+    font-size: 12px !important;
+    padding: 2px !important;
+    margin-left: 0;
+}
+
+
+
+/* Lighter teal-green for the dashboard Developer label */
+.dashboard-user small {
+    color: #6FA6A0 !important;
+}
+
+
+/* FINAL ACCOUNT COLOUR OVERRIDE — LIGHT TEAL GREEN */
+.dashboard-user h6 {
+    color: #A5D0C9 !important;
+}
+
+.dashboard-user small {
+    color: #78B7AC !important;
+}
+
+.dashboard-user .user-avatar {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+    border: 2px solid #78B7AC !important;
+    box-shadow: 0 4px 12px rgba(54, 125, 138, 0.25) !important;
+}
+
+
+
+/* CODELEDGER REVIEW HISTORY POPUP — CONSISTENT THEME */
+
+/* Centred popup */
+#reviewDetailsDialog.review-details-dialog {
+    position: fixed !important;
+    inset: 0 !important;
+    margin: auto !important;
+    transform: none !important;
+    width: min(850px, calc(100vw - 32px)) !important;
+    max-width: 850px !important;
+    max-height: 88vh !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    color: #FFFFFF !important;
+    background: #133336 !important;
+    border: 1px solid #367D8A !important;
+    border-radius: 17px !important;
+    box-shadow: 0 25px 80px rgba(1, 0, 1, 0.65) !important;
+}
+
+#reviewDetailsDialog::backdrop {
+    background: rgba(1, 0, 1, 0.78) !important;
+    backdrop-filter: blur(5px);
+}
+
+/* Header */
+#reviewDetailsDialog .review-dialog-header {
+    background: #285F6B !important;
+    border-bottom: 1px solid #367D8A !important;
+}
+
+#reviewDetailsDialog .review-dialog-eyebrow,
+#reviewDetailsDialog .review-dialog-header h3,
+#reviewDetailsDialog .review-dialog-header p {
+    color: #FFFFFF !important;
+}
+
+/* Close button */
+#reviewDetailsDialog .close-review-dialog {
+    color: #FFFFFF !important;
+    background: #133336 !important;
+    border: 1px solid #367D8A !important;
+}
+
+#reviewDetailsDialog .close-review-dialog:hover {
+    color: #FFFFFF !important;
+    background: #367D8A !important;
+    border-color: #FFFFFF !important;
+}
+
+/* Scrollable content */
+#reviewDetailsDialog .review-dialog-content {
+    max-height: calc(88vh - 105px) !important;
+    overflow-y: auto !important;
+    color: #FFFFFF !important;
+    background: #133336 !important;
+}
+
+/* Overview and finding cards */
+#reviewDetailsDialog .review-detail-overview,
+#reviewDetailsDialog .finding-detail-card {
+    color: #FFFFFF !important;
+    background: #285F6B !important;
+    border: 1px solid #367D8A !important;
+    border-radius: 12px !important;
+}
+
+#reviewDetailsDialog .detail-label,
+#reviewDetailsDialog .detail-summary,
+#reviewDetailsDialog .detail-score,
+#reviewDetailsDialog .detail-severity-section h4,
+#reviewDetailsDialog .findings-heading,
+#reviewDetailsDialog .finding-detail-card h5,
+#reviewDetailsDialog .finding-detail-card h6,
+#reviewDetailsDialog .finding-detail-card p,
+#reviewDetailsDialog .finding-detail-card .finding-line,
+#reviewDetailsDialog .detail-severity strong,
+#reviewDetailsDialog .detail-severity span {
+    color: #FFFFFF !important;
+}
+
+/* Severity breakdown: consistent palette for every level */
+#reviewDetailsDialog .detail-severity {
+    background: #133336 !important;
+    border: 1px solid #367D8A !important;
+    border-top: 3px solid #367D8A !important;
+}
+
+#reviewDetailsDialog .detail-severity.critical,
+#reviewDetailsDialog .detail-severity.high,
+#reviewDetailsDialog .detail-severity.medium,
+#reviewDetailsDialog .detail-severity.low,
+#reviewDetailsDialog .detail-severity.other {
+    border-top-color: #367D8A !important;
+}
+
+/* Severity badges: same teal treatment */
+#reviewDetailsDialog .finding-severity,
+#reviewDetailsDialog .severity-badge,
+#reviewDetailsDialog .detail-severity .severity-badge {
+    color: #FFFFFF !important;
+    background: #133336 !important;
+    border: 1px solid #367D8A !important;
+}
+
+/* Remove the original red, orange, yellow, green and grey severity colours */
+#reviewDetailsDialog .finding-detail-card.critical,
+#reviewDetailsDialog .finding-detail-card.high,
+#reviewDetailsDialog .finding-detail-card.medium,
+#reviewDetailsDialog .finding-detail-card.low,
+#reviewDetailsDialog .finding-detail-card.other {
+    border-left: 3px solid #367D8A !important;
+}
+
+#reviewDetailsDialog .finding-detail-card.critical .finding-severity,
+#reviewDetailsDialog .finding-detail-card.high .finding-severity,
+#reviewDetailsDialog .finding-detail-card.medium .finding-severity,
+#reviewDetailsDialog .finding-detail-card.low .finding-severity,
+#reviewDetailsDialog .finding-detail-card.other .finding-severity {
+    color: #FFFFFF !important;
+    background: #133336 !important;
+    border-color: #367D8A !important;
+}
+
+/* Empty state */
+#reviewDetailsDialog .no-findings {
+    color: #FFFFFF !important;
+    background: #285F6B !important;
+    border: 1px solid #367D8A !important;
+}
+
+/* Keyboard focus */
+#reviewDetailsDialog button:focus-visible {
+    outline: 2px solid #FFFFFF !important;
+    outline-offset: 3px;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    #reviewDetailsDialog.review-details-dialog {
+        width: calc(100vw - 24px) !important;
+        max-height: 88vh !important;
+    }
+
+    #reviewDetailsDialog .detail-severity-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+
+/* REVIEW HISTORY POPUP — DARKER TEAL FINISH */
+
+#reviewDetailsDialog.review-details-dialog {
+    background: #133336 !important;
+}
+
+#reviewDetailsDialog .review-dialog-header {
+    background: #133336 !important;
+}
+
+#reviewDetailsDialog .review-detail-overview,
+#reviewDetailsDialog .finding-detail-card,
+#reviewDetailsDialog .no-findings {
+    background: #133336 !important;
+}
+
+#reviewDetailsDialog .detail-severity {
+    background: #010001 !important;
+}
+
+#reviewDetailsDialog .close-review-dialog {
+    background: #010001 !important;
+}

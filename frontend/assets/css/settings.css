@@ -1,0 +1,589 @@
+/* CodeLedger Settings — approved five-colour palette only */
+
+.settings-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 28px 32px;
+    margin: 24px 0;
+    background: #133336;
+    border: 1px solid #367D8A;
+    border-radius: 16px;
+    color: #FFFFFF;
+}
+
+.settings-intro h3 {
+    color: #FFFFFF;
+    margin: 10px 0;
+    font-weight: 700;
+}
+
+.settings-intro p,
+.settings-intro .welcome-tag {
+    color: #FFFFFF;
+}
+
+.settings-intro-icon {
+    color: #367D8A;
+    flex-shrink: 0;
+}
+
+.settings-intro-icon svg {
+    width: 54px;
+    height: 54px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+}
+
+.settings-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 24px;
+}
+
+.settings-panel {
+    min-width: 0;
+    padding: 24px;
+    background: #133336;
+    border: 1px solid #285F6B;
+    border-radius: 16px;
+    color: #FFFFFF;
+}
+
+.settings-panel-wide {
+    grid-column: 1 / -1;
+}
+
+.settings-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.settings-heading h3 {
+    margin: 0 0 5px;
+    color: #FFFFFF;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.settings-heading p {
+    margin: 0;
+    color: #FFFFFF;
+    font-size: 0.88rem;
+}
+
+.settings-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: #285F6B;
+    color: #FFFFFF;
+    font-size: 1.25rem;
+}
+
+.settings-icon svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.settings-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.settings-field label {
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.settings-field input {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 13px;
+    border: 1px solid #285F6B;
+    border-radius: 9px;
+    outline: none;
+    background: #010001;
+    color: #FFFFFF;
+    font: inherit;
+}
+
+.settings-field input:focus {
+    border-color: #367D8A;
+    outline: 2px solid #367D8A;
+    outline-offset: 2px;
+}
+
+.settings-field input[readonly] {
+    background: #133336;
+    color: #FFFFFF;
+    cursor: not-allowed;
+}
+
+.settings-help-text {
+    display: block;
+    margin-top: 7px;
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.settings-primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 10px 19px;
+    border: 1px solid #367D8A;
+    border-radius: 9px;
+    background: #367D8A;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.settings-primary-btn:hover {
+    background: #285F6B;
+    border-color: #285F6B;
+    color: #FFFFFF;
+}
+
+.settings-primary-btn:disabled {
+    opacity: 1;
+    background: #285F6B;
+    border-color: #285F6B;
+    color: #FFFFFF;
+    cursor: not-allowed;
+}
+
+.settings-toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 15px 0;
+    border-bottom: 1px solid #285F6B;
+}
+
+.settings-toggle-row strong {
+    display: block;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+}
+
+.settings-toggle-row small {
+    display: block;
+    margin-top: 4px;
+    color: #FFFFFF;
+    font-size: 0.78rem;
+}
+
+.settings-switch {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+    width: 46px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.settings-switch input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.settings-switch span {
+    position: absolute;
+    inset: 0;
+    border: 1px solid #285F6B;
+    border-radius: 20px;
+    background: #010001;
+    transition: background 0.2s ease;
+}
+
+.settings-switch span::before {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    content: "";
+    transition: transform 0.2s ease;
+}
+
+.settings-switch input:checked + span {
+    background: #367D8A;
+    border-color: #367D8A;
+}
+
+.settings-switch input:checked + span::before {
+    transform: translateX(21px);
+}
+
+.settings-switch input:focus-visible + span {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 3px;
+}
+
+#notificationsForm > .settings-primary-btn {
+    margin-top: 20px;
+}
+
+.settings-message {
+    display: none;
+    margin: 0 0 20px;
+    padding: 13px 16px;
+    border: 1px solid #285F6B;
+    border-radius: 9px;
+    background: #133336;
+    color: #FFFFFF;
+}
+
+.settings-message.show {
+    display: block;
+}
+
+.settings-message.success {
+    border-color: #367D8A;
+    background: #133336;
+    color: #FFFFFF;
+}
+
+.settings-message.error {
+    border-color: #285F6B;
+    background: #010001;
+    color: #FFFFFF;
+}
+
+.settings-account-panel {
+    margin-bottom: 24px;
+    padding: 24px;
+    background: #133336;
+    border: 1px solid #285F6B;
+    border-radius: 16px;
+}
+
+.settings-logout-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 10px 20px;
+    border: 1px solid #367D8A;
+    border-radius: 9px;
+    background: #285F6B;
+    color: #FFFFFF;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.settings-logout-btn:hover {
+    background: #367D8A;
+    color: #FFFFFF;
+}
+
+.settings-logout-btn:focus-visible,
+.settings-primary-btn:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 3px;
+}
+
+.settings-account-panel .settings-heading {
+    margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-panel-wide {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .settings-intro {
+        padding: 22px;
+    }
+
+    .settings-intro-icon {
+        display: none;
+    }
+
+    .settings-panel,
+    .settings-account-panel {
+        padding: 19px;
+    }
+
+    .settings-heading {
+        gap: 11px;
+    }
+
+    .settings-toggle-row {
+        align-items: flex-start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .settings-primary-btn,
+    .settings-logout-btn,
+    .settings-switch span,
+    .settings-switch span::before {
+        transition: none;
+    }
+}
+
+/* Settings-page overrides for the shared theme */
+.dashboard-body .settings-intro {
+    background: #133336 !important;
+    border: 1px solid #367D8A !important;
+    box-shadow: none !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .settings-intro :is(h3, p, .welcome-tag) {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .settings-intro-icon {
+    color: #367D8A !important;
+}
+
+.dashboard-body .settings-panel,
+.dashboard-body .settings-account-panel {
+    background: #133336 !important;
+    border: 1px solid #285F6B !important;
+    box-shadow: none !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .settings-heading h3,
+.dashboard-body .settings-heading p,
+.dashboard-body .settings-field label,
+.dashboard-body .settings-help-text,
+.dashboard-body .settings-toggle-row strong,
+.dashboard-body .settings-toggle-row small {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .settings-field input {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    box-shadow: none !important;
+}
+
+.dashboard-body .settings-field input[readonly] {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .settings-field input:focus {
+    border-color: #367D8A !important;
+    outline: 2px solid #367D8A !important;
+    box-shadow: none !important;
+}
+
+.dashboard-body .settings-field input::placeholder {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .settings-icon {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body .settings-primary-btn {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    box-shadow: none !important;
+}
+
+.dashboard-body .settings-primary-btn:hover,
+.dashboard-body .settings-primary-btn:disabled {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+.dashboard-body .settings-message,
+.dashboard-body .settings-message.success,
+.dashboard-body .settings-message.error {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body .settings-logout-btn {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+.dashboard-body .settings-logout-btn:hover {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .settings-switch span {
+    background: #010001 !important;
+    border: 1px solid #285F6B !important;
+}
+
+.dashboard-body .settings-switch input:checked + span {
+    background: #367D8A !important;
+    border-color: #367D8A !important;
+}
+
+.dashboard-body .settings-switch span::before {
+    background: #FFFFFF !important;
+}
+
+/* FINAL SETTINGS PAGE THEME OVERRIDE */
+body.dashboard-body {
+    background:
+        linear-gradient(115deg, rgba(1,0,1,0.82), rgba(19,51,54,0.78)),
+        url("../images/codeledger_main_background.jpeg") center / cover fixed !important;
+    background-color: #010001 !important;
+    color: #FFFFFF !important;
+}
+
+body.dashboard-body .dashboard-sidebar {
+    background:
+        linear-gradient(rgba(1,0,1,0.55), rgba(1,0,1,0.70)),
+        url("../images/codeledger_main_background.jpeg") center center / cover no-repeat !important;
+    border-right: 1px solid #367D8A !important;
+}
+
+body.dashboard-body .dashboard-main {
+    background: transparent !important;
+    color: #FFFFFF !important;
+}
+
+body.dashboard-body .settings-intro,
+body.dashboard-body .settings-panel {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+}
+
+body.dashboard-body .settings-intro *,
+body.dashboard-body .settings-panel * {
+    color: #FFFFFF;
+}
+
+body.dashboard-body .settings-icon {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+}
+
+body.dashboard-body .settings-primary-btn {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+}
+
+body.dashboard-body .settings-primary-btn:hover {
+    background: #285F6B !important;
+    border-color: #285F6B !important;
+}
+
+body.dashboard-body .settings-field input {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+body.dashboard-body .settings-logout-btn {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+}
+
+/* FINAL SETTINGS PAGE THEME OVERRIDE */
+body.dashboard-body {
+    background:
+        linear-gradient(115deg, rgba(1,0,1,0.82), rgba(19,51,54,0.78)),
+        url("../images/codeledger_main_background.jpeg") center / cover fixed !important;
+    background-color: #010001 !important;
+    color: #FFFFFF !important;
+}
+
+body.dashboard-body .dashboard-sidebar {
+    background:
+        linear-gradient(rgba(1,0,1,0.55), rgba(1,0,1,0.70)),
+        url("../images/codeledger_main_background.jpeg") center center / cover no-repeat !important;
+    border-right: 1px solid #367D8A !important;
+}
+
+body.dashboard-body .dashboard-main {
+    background: transparent !important;
+    color: #FFFFFF !important;
+}
+
+body.dashboard-body .settings-intro,
+body.dashboard-body .settings-panel {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+}
+
+body.dashboard-body .settings-intro *,
+body.dashboard-body .settings-panel * {
+    color: #FFFFFF;
+}
+
+body.dashboard-body .settings-icon {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+}
+
+body.dashboard-body .settings-primary-btn {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+}
+
+body.dashboard-body .settings-primary-btn:hover {
+    background: #285F6B !important;
+    border-color: #285F6B !important;
+}
+
+body.dashboard-body .settings-field input {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border-color: #285F6B !important;
+}
+
+body.dashboard-body .settings-logout-btn {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+}

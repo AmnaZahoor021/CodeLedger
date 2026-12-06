@@ -1,0 +1,253 @@
+
+/* =====================================================
+   CODELEDGER DASHBOARD — FINAL DARK TEAL LAYOUT
+   Dashboard only. Existing API and sidebar behavior kept.
+   ===================================================== */
+
+.dashboard-body .dashboard-main {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .dashboard-main > * {
+    min-width: 0;
+}
+
+.dashboard-body .dashboard-welcome,
+.dashboard-body .dashboard-panel {
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 14px !important;
+    box-shadow: 0 10px 26px rgba(1,0,1,.32) !important;
+}
+
+.dashboard-body .dashboard-welcome {
+    background: linear-gradient(115deg, #010001, #133336) !important;
+    padding: 26px 28px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.dashboard-body .dashboard-welcome h3,
+.dashboard-body .dashboard-welcome p,
+.dashboard-body .dashboard-welcome .welcome-tag,
+.dashboard-body .dashboard-panel h3,
+.dashboard-body .dashboard-panel h4,
+.dashboard-body .dashboard-panel strong,
+.dashboard-body .dashboard-panel th {
+    color: #FFFFFF !important;
+}
+
+.dashboard-body .dashboard-welcome p,
+.dashboard-body .dashboard-panel p,
+.dashboard-body .dashboard-panel small,
+.dashboard-body .dashboard-panel span {
+    color: rgba(255,255,255,.74);
+}
+
+/* Recent reviews and priority findings */
+.dashboard-body .dashboard-panel {
+    padding: 22px !important;
+    margin-bottom: 24px !important;
+    min-width: 0;
+}
+
+.dashboard-body .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.dashboard-body .section-heading h3 {
+    margin: 0 0 5px !important;
+    font-size: 18px !important;
+}
+
+.dashboard-body .section-heading p {
+    margin: 0 !important;
+}
+
+.dashboard-body .dashboard-panel .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 9px;
+}
+
+.dashboard-body .dashboard-table {
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+}
+
+.dashboard-body .dashboard-table th {
+    padding: 14px 13px !important;
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border-bottom: 1px solid #367D8A !important;
+    font-size: 12px !important;
+    font-weight: 650 !important;
+    white-space: nowrap;
+    vertical-align: middle !important;
+}
+
+.dashboard-body .dashboard-table td {
+    padding: 14px 13px !important;
+    background: #010001 !important;
+    color: rgba(255,255,255,.88) !important;
+    border-bottom: 1px solid rgba(54,125,138,.34) !important;
+    font-size: 13px !important;
+    vertical-align: middle !important;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-body .dashboard-table tbody tr:hover td {
+    background: #133336 !important;
+}
+
+/* Recent review table: consistent column alignment */
+.dashboard-body .dashboard-panel:has(h3):has(.dashboard-table) .dashboard-table {
+    table-layout: auto;
+}
+
+.dashboard-body .dashboard-table td:nth-child(4),
+.dashboard-body .dashboard-table th:nth-child(4),
+.dashboard-body .dashboard-table td:nth-child(5),
+.dashboard-body .dashboard-table th:nth-child(5),
+.dashboard-body .dashboard-table td:nth-child(6),
+.dashboard-body .dashboard-table th:nth-child(6) {
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* Eight live statistics: equal-sized cards */
+.dashboard-body .dashboard-stats {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+    margin: 0 0 26px !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card {
+    min-width: 0 !important;
+    min-height: 148px !important;
+    padding: 22px !important;
+    background: #010001 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #285F6B !important;
+    border-radius: 13px !important;
+    box-shadow: 0 8px 22px rgba(1,0,1,.28) !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card:hover {
+    background: #133336 !important;
+    border-color: #367D8A !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card h3 {
+    color: #FFFFFF !important;
+    font-size: 32px !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card p {
+    color: rgba(255,255,255,.78) !important;
+}
+
+.dashboard-body .dashboard-stats .stat-card small {
+    color: rgba(255,255,255,.58) !important;
+}
+
+.dashboard-body .dashboard-stats .stat-icon {
+    background: #133336 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+}
+
+/* Code health panel */
+.dashboard-body .dashboard-health-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    margin-bottom: 24px;
+}
+
+.dashboard-body .health-score {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.dashboard-body .health-circle {
+    color: #FFFFFF !important;
+    border-color: #367D8A !important;
+    background: #133336 !important;
+}
+
+.dashboard-body .health-progress {
+    background: rgba(255,255,255,.13) !important;
+}
+
+.dashboard-body .health-progress > div {
+    background: #367D8A !important;
+}
+
+/* Buttons and links */
+.dashboard-body .dashboard-primary-btn,
+.dashboard-body .view-all-link {
+    background: #285F6B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #367D8A !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+}
+
+.dashboard-body .dashboard-primary-btn:hover,
+.dashboard-body .view-all-link:hover {
+    background: #367D8A !important;
+    color: #FFFFFF !important;
+}
+
+/* Responsive layout */
+@media (max-width: 1100px) {
+    .dashboard-body .dashboard-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard-body .dashboard-welcome {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-body .dashboard-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+    }
+
+    .dashboard-body .dashboard-stats .stat-card {
+        min-height: 132px !important;
+        padding: 16px !important;
+    }
+
+    .dashboard-body .dashboard-panel {
+        padding: 16px !important;
+    }
+
+    .dashboard-body .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 420px) {
+    .dashboard-body .dashboard-stats {
+        grid-template-columns: 1fr !important;
+    }
+}

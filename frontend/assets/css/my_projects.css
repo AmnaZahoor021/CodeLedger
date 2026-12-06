@@ -1,0 +1,385 @@
+/* My Projects — CodeLedger dark navy and teal theme */
+
+.my-projects-page .dashboard-main {
+    color: #ffffff;
+}
+
+.my-projects-page .projects-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 30px;
+    margin-bottom: 28px;
+    border: 1px solid #285F6B;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #010001, #102B30 70%, #173C42);
+    box-shadow: 0 10px 28px rgba(1, 0, 1, .25);
+}
+
+.my-projects-page .projects-eyebrow {
+    color: #69C5CE;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.my-projects-page .projects-banner h3 {
+    margin: 9px 0;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.my-projects-page .projects-banner p {
+    margin: 0;
+    color: #c5d5d8;
+}
+
+.my-projects-page .projects-primary-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 11px 18px;
+    border: 1px solid #367D8A;
+    border-radius: 9px;
+    background: #285F6B;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.my-projects-page .projects-primary-link:hover {
+    background: #367D8A;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.my-projects-page .projects-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 0 0 20px;
+}
+
+.my-projects-page .projects-toolbar h3 {
+    margin: 0 0 5px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 750;
+}
+
+.my-projects-page .projects-toolbar p {
+    margin: 0;
+    color: #aebfc2;
+    font-size: 13px;
+}
+
+.my-projects-page #projectSearch {
+    width: min(100%, 310px);
+    padding: 11px 14px;
+    border: 1px solid #285F6B;
+    border-radius: 9px;
+    outline: none;
+    background: #080e10;
+    color: #ffffff;
+}
+
+.my-projects-page #projectSearch:focus {
+    border-color: #69C5CE;
+    box-shadow: 0 0 0 3px rgba(54, 125, 138, .2);
+}
+
+.my-projects-page #projectSearch::placeholder {
+    color: #91a4a8;
+}
+
+.my-projects-page .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 18px;
+}
+
+.my-projects-page .project-card {
+    min-width: 0;
+    padding: 22px;
+    border: 1px solid #285F6B;
+    border-radius: 14px;
+    background: #010001;
+    box-shadow: 0 8px 24px rgba(1, 0, 1, .22);
+    transition: border-color .2s ease, transform .2s ease;
+}
+
+.my-projects-page .project-card:hover {
+    border-color: #367D8A;
+    transform: translateY(-2px);
+}
+
+.my-projects-page .project-card-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.my-projects-page .project-card-icon {
+    display: grid;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    place-items: center;
+    border: 1px solid #367D8A;
+    border-radius: 11px;
+    background: #102B30;
+    color: #8AD9DF;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.my-projects-page .project-title-area {
+    min-width: 0;
+}
+
+.my-projects-page .project-title-area h4 {
+    overflow-wrap: anywhere;
+    margin: 0 0 4px;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.my-projects-page .project-id {
+    color: #69C5CE;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1px;
+}
+
+.my-projects-page .project-description {
+    min-height: 48px;
+    margin: 20px 0;
+    color: #c2ced0;
+    font-size: 13px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.my-projects-page .project-card-divider {
+    height: 1px;
+    background: #24474D;
+}
+
+.my-projects-page .project-date-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 0 17px;
+    color: #9eb1b5;
+    font-size: 12px;
+}
+
+.my-projects-page .project-date-row strong {
+    color: #ffffff;
+    font-weight: 650;
+}
+
+.my-projects-page .project-card-actions,
+.my-projects-page .project-dialog-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.my-projects-page .project-button {
+    padding: 9px 13px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease;
+}
+
+.my-projects-page .project-button:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.my-projects-page .project-button.secondary {
+    border-color: #367D8A;
+    background: #102B30;
+    color: #ffffff;
+}
+
+.my-projects-page .project-button.secondary:hover {
+    background: #1c454c;
+}
+
+.my-projects-page .project-button.danger {
+    border-color: #8f3d52;
+    background: #32151f;
+    color: #ffb7c6;
+}
+
+.my-projects-page .project-button.danger:hover {
+    background: #54202e;
+}
+
+.my-projects-page .project-button.primary {
+    background: #285F6B;
+    color: #ffffff;
+}
+
+.my-projects-page .project-button.primary:hover {
+    background: #367D8A;
+}
+
+.my-projects-page .project-status {
+    margin-bottom: 16px;
+    color: #9fe3c1;
+    font-size: 13px;
+}
+
+.my-projects-page .project-status[data-type="error"] {
+    color: #ff9eae;
+}
+
+.my-projects-page .project-status[data-type="success"] {
+    color: #9fe3c1;
+}
+
+.my-projects-page .project-loading,
+.my-projects-page .project-no-match {
+    grid-column: 1 / -1;
+    padding: 24px;
+    color: #b8c9cc;
+    text-align: center;
+}
+
+.my-projects-page .projects-empty {
+    padding: 48px 20px;
+    border: 1px dashed #367D8A;
+    border-radius: 14px;
+    background: rgba(1, 0, 1, .7);
+    text-align: center;
+}
+
+.my-projects-page .empty-project-icon {
+    margin-bottom: 12px;
+    color: #69C5CE;
+    font-size: 38px;
+}
+
+.my-projects-page .projects-empty h3 {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.my-projects-page .projects-empty p {
+    margin-bottom: 20px;
+    color: #b8c9cc;
+}
+
+.my-projects-page .project-dialog {
+    width: min(92vw, 510px);
+    padding: 25px;
+    border: 1px solid #367D8A;
+    border-radius: 15px;
+    background: #080e10;
+    color: #ffffff;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+}
+
+.my-projects-page .project-dialog::backdrop {
+    background: rgba(0, 0, 0, .75);
+    backdrop-filter: blur(3px);
+}
+
+.my-projects-page .project-dialog-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.my-projects-page .project-dialog-heading h3 {
+    margin: 7px 0 0;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.my-projects-page .dialog-close {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #285F6B;
+    border-radius: 8px;
+    background: #102B30;
+    color: #ffffff;
+    font-size: 23px;
+    line-height: 1;
+}
+
+.my-projects-page .project-dialog label {
+    display: block;
+    margin: 14px 0 7px;
+    color: #dce8e9;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.my-projects-page .project-dialog input,
+.my-projects-page .project-dialog textarea {
+    display: block;
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #285F6B;
+    border-radius: 8px;
+    outline: none;
+    background: #010607;
+    color: #ffffff;
+}
+
+.my-projects-page .project-dialog input:focus,
+.my-projects-page .project-dialog textarea:focus {
+    border-color: #69C5CE;
+    box-shadow: 0 0 0 3px rgba(54, 125, 138, .2);
+}
+
+.my-projects-page .dialog-error {
+    min-height: 18px;
+    margin: 10px 0;
+    color: #ff9eae;
+    font-size: 12px;
+}
+
+.my-projects-page .project-dialog-actions {
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+    .my-projects-page .projects-banner,
+    .my-projects-page .projects-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .my-projects-page .projects-primary-link {
+        align-self: flex-start;
+    }
+
+    .my-projects-page #projectSearch {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .my-projects-page .project-card,
+    .my-projects-page .projects-primary-link {
+        transition: none;
+    }
+}
