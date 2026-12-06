@@ -1,0 +1,83 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+config/secrets/
+
+# Local database backups and dumps
+/backups/**/*.sql
+*.sql.gz
+*.dump
+
+# IDE and operating system files
+.DS_Store
+Thumbs.db
+
+# Local Spring configuration
+application-local.properties
+application-*.local.properties
+
+# Temporary logs
+*.log
+
+# Generated diagnostic output
+/build-error.txt
+/checkstyle-output.txt
+/checkstyle-after-config-output.txt
+/pmd-output.txt
+/pmd-after-fix-output.txt
+
+# SQL dumps (allow future database migrations)
+*.sql
+!src/main/resources/db/migration/
+!src/main/resources/db/migration/*.sql
+
+# Local backup copies
+*.bak
+*.backup
+*.icons-backup
+pom.xml.broken-backup
+
+# Persistent environment and deployment secrets
+environment.sh
+*.env
+*.env.*
+.env
+.env.*
